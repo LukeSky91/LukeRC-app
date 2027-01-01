@@ -1,0 +1,10 @@
+{
+ "fw": "0.9",
+ "build": "679736cd",
+ "frame": 3,
+ "date": "2027-01-01T19:56:52Z",
+ "subject": "RX: trims move the servos without a link too (start, change from the page, STOP, update)",
+ "file": "luke_fly_rx-679736cd.bin",
+ "size": 631920,
+ "sha256": "7a45e031795dede0baa9e77539754141cc2e8b849f8f359258f62471564dd24c"
+}

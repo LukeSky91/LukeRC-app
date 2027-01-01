@@ -1,0 +1,10 @@
+{
+ "fw": "0.9",
+ "build": "b7edc7fc",
+ "frame": 3,
+ "date": "2027-01-01T21:08:03Z",
+ "subject": "TX flight views: messages closed by the knob, alerts kept 1 s and not replaced, LINK LOST on every view, new telemetry layout with worst link, arrow trims on sticks and telemetry",
+ "file": "luke_tx-b7edc7fc.bin",
+ "size": 653712,
+ "sha256": "b99d8412e9e8b70cdd81c9e5e7250a97f951850566453613a20a6479d6a6a3b8"
+}

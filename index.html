@@ -1,0 +1,2568 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LukeRC – konfiguracja</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 92.2 92.2%22%3E%3Cpath fill=%22%23D9560F%22 fill-rule=%22evenodd%22 d=%22M13.67 21.1 L12.25 21.6 L10.91 22.3 L9.65 23.0 L8.45 23.8 L7.34 24.8 L6.30 25.8 L5.34 26.9 L4.46 28.1 L3.65 29.4 L2.93 30.8 L2.28 32.2 L1.71 33.8 L1.23 35.4 L0.82 37.0 L0.49 38.7 L0.25 40.5 L0.08 42.3 L0.00 44.2 L0.00 46.1 L0.08 48.1 L1.08 60.1 L1.27 61.6 L1.55 63.0 L1.94 64.2 L2.43 65.4 L3.00 66.5 L3.65 67.5 L4.37 68.5 L5.16 69.3 L6.01 70.0 L6.91 70.6 L7.85 71.1 L8.83 71.5 L9.85 71.8 L10.89 72.0 L11.94 72.0 L13.01 72.0 L14.08 71.8 L15.15 71.5 L16.20 71.1 L17.24 70.6 L18.26 69.9 L19.24 69.1 L20.18 68.2 L21.08 67.1 L29.08 56.1 L63.08 56.1 L71.08 67.1 L71.98 68.2 L72.93 69.1 L73.91 69.9 L74.93 70.6 L75.97 71.1 L77.02 71.5 L78.09 71.8 L79.16 72.0 L80.22 72.0 L81.28 72.0 L82.32 71.8 L83.33 71.5 L84.32 71.1 L85.26 70.6 L86.16 70.0 L87.01 69.3 L87.80 68.5 L88.52 67.5 L89.17 66.5 L89.74 65.4 L90.22 64.2 L90.61 63.0 L90.90 61.6 L91.08 60.1 L92.08 48.1 L92.17 46.1 L92.17 44.2 L92.09 42.3 L91.92 40.5 L91.68 38.7 L91.35 37.0 L90.94 35.4 L90.45 33.8 L89.89 32.2 L89.24 30.8 L88.51 29.4 L87.71 28.1 L86.83 26.9 L85.87 25.8 L84.83 24.8 L83.71 23.8 L82.52 23.0 L81.26 22.3 L79.91 21.6 L78.50 21.1 L77.00 20.7 L75.44 20.4 L73.80 20.2 L72.08 20.1 L20.08 20.1 L18.37 20.2 L16.73 20.4 L15.16 20.68Z M17.39 32.6 L17.56 32.2 L17.76 31.9 L17.99 31.6 L18.26 31.3 L18.55 31.0 L18.86 30.8 L19.20 30.6 L19.55 30.4 L19.92 30.3 L20.30 30.2 L20.69 30.1 L21.08 30.1 L33.08 30.1 L33.48 30.1 L33.86 30.2 L34.25 30.3 L34.61 30.4 L34.97 30.6 L35.31 30.8 L35.62 31.0 L35.91 31.3 L36.18 31.6 L36.41 31.9 L36.61 32.2 L36.78 32.6 L36.91 33.0 L37.01 33.4 L37.06 33.7 L37.08 34.1 L37.08 46.1 L37.06 46.5 L37.01 46.9 L36.91 47.3 L36.78 47.7 L36.61 48.0 L36.41 48.4 L36.18 48.7 L35.91 49.0 L35.62 49.2 L35.31 49.5 L34.97 49.7 L34.61 49.8 L34.25 50.0 L33.86 50.0 L33.48 50.1 L33.08 50.1 L21.08 50.1 L20.69 50.1 L20.30 50.0 L19.92 50.0 L19.55 49.8 L19.20 49.7 L18.86 49.5 L18.55 49.2 L18.26 49.0 L17.99 48.7 L17.76 48.4 L17.56 48.0 L17.39 47.7 L17.26 47.3 L17.16 46.9 L17.10 46.5 L17.08 46.1 L17.08 34.1 L17.10 33.7 L17.16 33.4 L17.26 32.97Z M55.26 33.0 L55.39 32.6 L55.56 32.2 L55.76 31.9 L55.99 31.6 L56.26 31.3 L56.55 31.0 L56.86 30.8 L57.20 30.6 L57.55 30.4 L57.92 30.3 L58.30 30.2 L58.69 30.1 L59.08 30.1 L71.08 30.1 L71.48 30.1 L71.86 30.2 L72.25 30.3 L72.61 30.4 L72.97 30.6 L73.31 30.8 L73.62 31.0 L73.91 31.3 L74.18 31.6 L74.41 31.9 L74.61 32.2 L74.78 32.6 L74.91 33.0 L75.01 33.4 L75.06 33.7 L75.08 34.1 L75.08 46.1 L75.06 46.5 L75.01 46.9 L74.91 47.3 L74.78 47.7 L74.61 48.0 L74.41 48.4 L74.18 48.7 L73.91 49.0 L73.62 49.2 L73.31 49.5 L72.97 49.7 L72.61 49.8 L72.25 50.0 L71.86 50.0 L71.48 50.1 L71.08 50.1 L59.08 50.1 L58.69 50.1 L58.30 50.0 L57.92 50.0 L57.55 49.8 L57.20 49.7 L56.86 49.5 L56.55 49.2 L56.26 49.0 L55.99 48.7 L55.76 48.4 L55.56 48.0 L55.39 47.7 L55.26 47.3 L55.16 46.9 L55.10 46.5 L55.08 46.1 L55.08 34.1 L55.10 33.7 L55.16 33.35Z M31.50 39.2 L31.39 38.8 L31.24 38.4 L31.05 38.0 L30.83 37.6 L30.56 37.3 L30.27 37.0 L29.94 36.6 L29.58 36.4 L29.21 36.2 L28.81 36.0 L28.39 35.8 L27.96 35.7 L27.52 35.6 L27.08 35.6 L26.64 35.6 L26.21 35.7 L25.78 35.8 L25.36 36.0 L24.96 36.2 L24.58 36.4 L24.23 36.6 L23.90 37.0 L23.61 37.3 L23.34 37.6 L23.12 38.0 L22.93 38.4 L22.78 38.8 L22.67 39.2 L22.61 39.7 L22.58 40.1 L22.61 40.6 L22.67 41.0 L22.78 41.4 L22.93 41.9 L23.12 42.2 L23.34 42.6 L23.61 43.0 L23.90 43.3 L24.23 43.6 L24.58 43.9 L24.96 44.1 L25.36 44.3 L25.78 44.4 L26.21 44.5 L26.64 44.6 L27.08 44.6 L27.52 44.6 L27.96 44.5 L28.39 44.4 L28.81 44.3 L29.21 44.1 L29.58 43.9 L29.94 43.6 L30.27 43.3 L30.56 43.0 L30.83 42.6 L31.05 42.2 L31.24 41.9 L31.39 41.4 L31.50 41.0 L31.56 40.6 L31.58 40.1 L31.56 39.69Z M69.56 39.7 L69.50 39.2 L69.39 38.8 L69.24 38.4 L69.05 38.0 L68.83 37.6 L68.56 37.3 L68.27 37.0 L67.94 36.6 L67.58 36.4 L67.21 36.2 L66.81 36.0 L66.39 35.8 L65.96 35.7 L65.52 35.6 L65.08 35.6 L64.64 35.6 L64.21 35.7 L63.78 35.8 L63.36 36.0 L62.96 36.2 L62.58 36.4 L62.23 36.6 L61.90 37.0 L61.61 37.3 L61.34 37.6 L61.12 38.0 L60.93 38.4 L60.78 38.8 L60.67 39.2 L60.61 39.7 L60.58 40.1 L60.61 40.6 L60.67 41.0 L60.78 41.4 L60.93 41.9 L61.12 42.2 L61.34 42.6 L61.61 43.0 L61.90 43.3 L62.23 43.6 L62.58 43.9 L62.96 44.1 L63.36 44.3 L63.78 44.4 L64.21 44.5 L64.64 44.6 L65.08 44.6 L65.52 44.6 L65.96 44.5 L66.39 44.4 L66.81 44.3 L67.21 44.1 L67.58 43.9 L67.94 43.6 L68.27 43.3 L68.56 43.0 L68.83 42.6 L69.05 42.2 L69.24 41.9 L69.39 41.4 L69.50 41.0 L69.56 40.6 L69.58 40.13Z%22/%3E%3C/svg%3E">
+<style>
+:root {
+  --bg: #f4f5f7; --card: #fff; --text: #1c1f24; --muted: #6b7280; --line: #e3e5e8;
+  --accent: #2563eb; --ok: #15803d; --warn: #b45309; --bad: #b91c1c;
+  --fill: #2563eb; --stop: #b91c1c; /* under white text */
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #111418; --card: #1a1e24; --text: #e8eaed; --muted: #9aa1ab; --line: #2a3038;
+          --accent: #60a5fa; --ok: #4ade80; --warn: #fbbf24; --bad: #f87171; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; font: 15px/1.4 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+       background: var(--bg); color: var(--text); }
+header { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; padding: 12px 16px;
+         background: var(--card); border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 2; }
+header h1 { font-size: 17px; margin: 0; display: flex; align-items: center; gap: 8px; }
+header h1 .logo { height: 1.25em; width: auto; flex: none; }
+#devinfo { color: var(--muted); font-size: 13px; }
+.spacer { flex: 1; }
+button { font: inherit; padding: 8px 14px; min-height: 40px; white-space: nowrap; border-radius: 8px; border: 1px solid var(--line);
+         background: var(--card); color: var(--text); cursor: pointer; }
+button.primary { background: var(--fill); border-color: var(--fill); color: #fff; }
+button.stop { background: var(--stop); border-color: var(--stop); color: #fff; font-weight: 600; }
+button:disabled { opacity: .5; cursor: default; }
+nav { display: flex; gap: 4px; padding: 8px 16px 0; }
+nav button { border-radius: 8px 8px 0 0; border-bottom: none; }
+nav button.active { background: var(--fill); color: #fff; border-color: var(--fill); }
+main { padding: 16px; max-width: 980px; margin: 0 auto; }
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin-bottom: 16px; }
+.tile { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; }
+.tile .k { color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: .04em; }
+.tile .v { font-size: 22px; font-weight: 600; margin-top: 2px; font-variant-numeric: tabular-nums; }
+.tile .k .unit { text-transform: none; }
+.tile .s { color: var(--muted); font-size: 12px; }
+.ok { color: var(--ok); } .warn { color: var(--warn); } .bad { color: var(--bad); }
+section.card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; margin-bottom: 16px; }
+section.card h2 { font-size: 15px; margin: 0 0 10px; display: flex; align-items: center; gap: 8px; }
+section.card h2 .spacer { flex: 1; }
+.servo { display: grid; grid-template-columns: 1fr auto auto; gap: 2px 14px; align-items: center; padding: 8px 0 4px;
+         border-top: 1px solid var(--line); }
+.servo input[type=range] { grid-column: 1 / -1; }
+.servo:first-of-type { border-top: none; }
+.servo .name { font-weight: 600; white-space: nowrap; } .servo .pin { color: var(--muted); font-size: 12px; font-weight: 400; display: block; }
+.servo .sw { font-size: 13px; color: var(--muted); white-space: nowrap; }
+.servo .us { text-align: right; font-weight: 600; font-variant-numeric: tabular-nums; }
+input[type=range] { width: 100%; accent-color: var(--accent); }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; margin: 8px 0; }
+.seg button { border-radius: 0; } .seg button:first-child { border-radius: 8px 0 0 8px; }
+.seg button:last-child { border-radius: 0 8px 8px 0; } .seg button.on { background: var(--fill); color: #fff; border-color: var(--fill); }
+.note { color: var(--muted); font-size: 13px; }
+#log { height: 55vh; min-height: 160px; overflow: auto; background: var(--card); border: 1px solid var(--line); border-radius: 10px;
+       padding: 8px 10px; font: 12px/1.45 ui-monospace, Consolas, monospace; white-space: pre; overflow-x: auto; }
+#log .tx { color: var(--accent); } #log .js { color: var(--muted); }
+.cmdline { display: flex; gap: 8px; margin-top: 8px; }
+.cmdline input { flex: 1; font: inherit; padding: 8px; border-radius: 8px; border: 1px solid var(--line);
+                 background: var(--card); color: var(--text); }
+.tiles.sens { grid-template-columns: repeat(3, 1fr); margin-bottom: 0; }
+@media (max-width: 560px) { .tiles.sens { grid-template-columns: repeat(2, 1fr); } }
+.tiles.calv { grid-template-columns: repeat(4, 1fr); margin: 8px 0 0; }
+@media (max-width: 560px) { .tiles.calv { grid-template-columns: repeat(2, 1fr); } }
+section.card h3 { font-size: 13px; margin: 14px 0 4px; color: var(--muted); font-weight: 600; }
+.calwarn { border-left: 3px solid var(--warn); padding: 6px 10px; font-size: 13px; margin: 6px 0; }
+button.sm { padding: 6px 10px; }
+input[type=number], #rxCodeNew { font: inherit; padding: 6px; border-radius: 8px; border: 1px solid var(--line);
+                     background: var(--card); color: var(--text); }
+.hidden { display: none !important; }
+#nosupport { background: var(--card); border: 1px solid var(--bad); border-radius: 10px; padding: 12px; margin-bottom: 16px; }
+
+
+/* ---------- layout helpers ---------- */
+.tiles.stat { grid-template-columns: repeat(5, 1fr); }
+@media (max-width: 900px) { .tiles.stat { grid-template-columns: 1fr 1fr; } .tiles.stat .wide { grid-column: 1 / -1; } }
+#tAcc, #tGyr { font-size: 17px; }
+.btnrow { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 8px; margin: 8px 0; }
+.btnrow.steps { grid-template-columns: 1fr 1.6fr 1fr; grid-auto-flow: row; }
+.btnrow .num { display: flex; align-items: center; gap: 6px; }
+.btnrow .num input { width: 100%; text-align: center; min-height: 40px; }
+.seg.full { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; margin: 8px 0; }
+.seg.full button { padding: 8px 4px; overflow: hidden; text-overflow: ellipsis; }
+.note.gap { margin: 4px 0 10px; }
+.badge { font-size: 12px; font-weight: 600; color: var(--warn); border: 1px solid var(--warn); border-radius: 999px; padding: 1px 8px; }
+label.chk { display: flex; align-items: center; gap: 8px; margin: 8px 0; min-height: 36px; }
+.scale { display: flex; justify-content: space-between; color: var(--muted); font-size: 13px; font-variant-numeric: tabular-nums; }
+.scale #calLogVal { color: var(--text); font-weight: 600; }
+input[type=range] { margin: 10px 0; height: 24px; }
+
+/* ---------- phone (Luke: S22 Ultra, ~412 px) ---------- */
+@media (max-width: 560px) {
+  body { font-size: 15px; }
+  header { padding: 8px 12px; gap: 8px; }
+  main { padding: 10px; }
+  nav { padding: 6px 10px 0; }
+  section.card { padding: 10px 12px; margin-bottom: 10px; }
+  .tiles { gap: 8px; margin-bottom: 10px; }
+  .tile { padding: 8px 10px; }
+  .tile .v { font-size: 19px; }
+  #tAcc, #tGyr { font-size: 15px; }
+  .tile .k { font-size: 11px; }
+  .tiles.calv .v { font-size: 18px; }
+  .seg.full button { font-size: 14px; }
+}
+
+.row.tight { margin: 6px 0 0; }
+details#adv { margin-top: 4px; }
+details#adv summary { color: var(--muted); font-size: 13px; padding: 6px 0; cursor: pointer; }
+details#adv .row { margin: 4px 0; }
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 10px; margin: 8px 0; }
+.grid2 label { display: flex; flex-direction: column; gap: 4px; font-size: 13px; color: var(--muted); }
+.grid2 input[type=number] { width: 100%; min-height: 40px; }
+.grid2 .seg.full button { font-size: 14px; }
+body.rflink .rfLock { pointer-events: none; }
+body.rflink .rfLock :is(input, button, label) { opacity: .45; } /* values stay readable */
+.trims { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px 10px; margin: 4px 0 10px; }
+.trims label { display: flex; flex-direction: column; gap: 4px; font-size: 13px; color: var(--muted); }
+.trims input[type=number] { font-size: 15px; width: 100%; min-height: 40px; }
+.help { margin: 6px 0; padding-left: 20px; } .help li { margin: 4px 0; } .help b { color: var(--text); }
+.rxMore { margin: 0 0 10px; }
+.rxMore summary { color: var(--muted); font-size: 13px; padding: 6px 0; cursor: pointer; }
+.padKeys { grid-template-columns: 1fr auto 1fr; } .padKeys button { padding: 8px; }
+#pairHelp ol { margin: 6px 0 0; padding-left: 20px; }
+#pairHelp li { margin: 4px 0; }
+.warnbox { border-left: 3px solid var(--warn, #e8b339); padding: 6px 10px; margin: 0 0 10px; }
+.pads { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 6px 0 8px; }
+.pad { position: relative; aspect-ratio: 1; max-height: 62vh; justify-self: center; width: 100%;
+  border: 1px solid var(--line, #333); border-radius: 14px; background: rgba(255,255,255,.03); touch-action: none; user-select: none; }
+.pad .cross { position: absolute; inset: 0; background:
+  linear-gradient(var(--line, #333), var(--line, #333)) center/1px 100% no-repeat,
+  linear-gradient(var(--line, #333), var(--line, #333)) center/100% 1px no-repeat; opacity: .7; }
+.pad .knob { position: absolute; width: 22%; aspect-ratio: 1; border-radius: 50%; left: 50%; top: 50%;
+  transform: translate(-50%, -50%); background: var(--accent, #5aa9ff); box-shadow: 0 0 0 3px rgba(90,169,255,.25); pointer-events: none; }
+.pad.on { border-color: var(--accent, #5aa9ff); }
+.pad .padLbl { position: absolute; left: 8px; bottom: 6px; font-size: 11px; color: var(--muted); pointer-events: none; }
+.padVals { text-align: center; font-variant-numeric: tabular-nums; margin-bottom: 8px; }
+#padState.armed, #txLink.armed { background: #c0392b; color: #fff; }
+#padState.wait, #txLink.wait { background: #d68910; color: #fff; }
+#padTel { grid-template-columns: repeat(5, 1fr); margin-bottom: 0; }
+@media (max-width: 900px) { #padTel { grid-template-columns: 1fr 1fr; } #padTel .wide { grid-column: 1 / -1; } }
+button.held { background: var(--accent, #5aa9ff); color: #000; }
+/* transmitter pad: pale blue on hover, accent while pressed */
+@media (hover: hover) { /* on a touch screen :hover stays after the finger is gone */
+  .txk:hover:not(:disabled):not(.held), #txEncL:hover:not(:disabled):not(.held), #txEncR:hover:not(:disabled):not(.held) { background: #dcebff; color: #000; }
+}
+#txEncL.held, #txEncR.held { background: var(--accent, #5aa9ff); color: #000; }
+@media (orientation: landscape) and (max-height: 560px) {
+  #tab-pad .pads { grid-template-columns: 1fr 1fr; }
+  #tab-pad .pad { width: min(100%, calc(100vh - 190px)); }
+  #tab-pad .card h2 { margin-bottom: 2px; }
+}
+.txOnly { display: none; }
+body.devtx .txOnly { display: revert; }
+body.devtx .planeOnly { display: none !important; }
+pre.oled { margin: 0; width: 128px; height: 64px; box-sizing: content-box; padding: 4px 6px; background: #000; color: #8fd3ff;
+  font: 10px/12px ui-monospace, Consolas, monospace; border: 1px solid #333; border-radius: 4px; overflow: hidden; white-space: pre; }
+.led { display: inline-block; width: 16px; height: 16px; border-radius: 50%; background: #000; border: 1px solid #444; }
+
+/* ===== page mode: Nadajnik / Odbiornik ===== */
+.devSel { display: inline-flex; gap: 0; }
+.devSel button { border-radius: 0; min-height: 34px; padding: 4px 14px; }
+.devSel button:first-child { border-radius: 8px 0 0 8px; }
+.devSel button:last-child { border-radius: 0 8px 8px 0; border-left: none; }
+.devSel button.active { background: var(--fill); color: #fff; border-color: var(--fill); }
+.devSel button:disabled { opacity: .4; }
+body.devtx .rxOnly { display: none !important; }
+.devWarn { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin: 8px 12px; }
+
+/* ===== transmitter pad, laid out like the PCB ===== */
+#tab-tx { --stick: clamp(130px, min(24vw, calc(100vh - 440px)), 340px); --key: clamp(34px, 5.2vh, 52px);
+  --oledW: clamp(256px, min(36vw, calc(100vh - 330px) * 2), 640px); padding: 8px 12px 0; }
+.txPad { display: grid; grid-template-columns: 1fr auto 1fr; gap: 14px 18px; align-items: start; max-width: 1500px; margin: 0 auto; }
+.txSide { display: flex; flex-direction: column; align-items: center; gap: 10px; }
+.txShoulder { display: flex; gap: 8px; justify-content: center; }
+.txShoulder button { min-width: calc(var(--stick) * .55); min-height: 40px; font-weight: 600; }
+.txStick { width: var(--stick); }
+.txStick .pad { width: 100%; max-height: none; }
+.txDpad { display: grid; grid-template-columns: repeat(3, var(--key)); grid-template-rows: repeat(3, var(--key)); gap: 4px; }
+.txDpad > span { display: block; }
+.txDpad button { width: 100%; height: 100%; padding: 0; min-height: 0; font-size: 18px; }
+.txDc { border-radius: 50%; border: 1px dashed var(--line, #333); }
+.txFkeys { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; max-width: var(--stick); }
+.txFkeys button { min-width: 72px; min-height: var(--key); font-weight: 600; }
+.txCenter { display: flex; flex-direction: column; align-items: center; gap: 10px; }
+.txScreen { display: flex; flex-direction: column; align-items: center; gap: 6px; background: var(--bg, #111); }
+.txScreenHead { display: flex; justify-content: space-between; align-items: center; width: var(--oledW); }
+.txTitle { font-weight: 600; color: var(--muted); font-size: 13px; }
+.oledBox { width: var(--oledW); height: calc(var(--oledW) / 2); background: #000; border: 2px solid #2a2a2a; border-radius: 6px;
+  display: flex; align-items: center; justify-content: center; overflow: hidden; }
+canvas.oledfb { width: 100%; height: 100%; image-rendering: pixelated; display: block; }
+.oledBox pre.oled { border: none; transform: scale(calc(var(--oledW) / 140px)); transform-origin: center; }
+.txLeds { display: flex; gap: 18px; font-size: 13px; }
+.txLeds > span { display: inline-flex; align-items: center; gap: 6px; }
+.txInfo { text-align: center; max-width: var(--oledW); font-size: 12px; color: var(--muted); min-height: 2.4em; }
+.txEnc { display: flex; gap: 8px; align-items: center; }
+.txEnc > button, .txEnc .txk { min-width: 64px; min-height: 44px; font-size: 20px; }
+.txEnc .txk { font-size: 14px; border-radius: 50%; min-width: 64px; min-height: 64px; }
+.txTools { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; justify-content: center; margin: 12px auto 4px; }
+.txTools .chk { margin: 0; }
+.emuChk { border: 1px dashed #b58a00; border-radius: 6px; padding: 2px 8px; }
+#txEmuOpts { display: inline-flex; gap: 8px; align-items: center; }
+#txEmuOpts.hidden { display: none !important; }
+.txHelp { max-width: 900px; margin: 0 auto 8px; }
+.txHelp summary { color: var(--muted); font-size: 13px; cursor: pointer; text-align: center; }
+body.devtx .txPad .padLbl { font-size: 10px; }
+
+/* phone, landscape: stick and D-pad / F keys side by side */
+@media (orientation: landscape) and (max-height: 560px) {
+  #tab-tx { --stick: clamp(110px, min(100vh - 215px, 18vw), 240px); --key: clamp(30px, 9vh, 42px);
+    --oledW: clamp(200px, min(30vw, calc(100vh - 200px) * 2), 340px); padding-top: 4px; }
+  .txPad { gap: 6px 10px; }
+  .txSide { display: grid; gap: 6px; align-items: center; justify-items: center; }
+  .txLeft { grid-template-areas: "lb lb" "st dp"; }
+  .txRight { grid-template-areas: "rb rb" "fk st"; }
+  .txLeft .txShoulder, .txRight .txShoulder { grid-area: lb; }
+  .txRight .txShoulder { grid-area: rb; }
+  .txStick { grid-area: st; }
+  .txDpad { grid-area: dp; }
+  .txFkeys { grid-area: fk; flex-direction: column; }
+  .txShoulder button { min-height: 32px; }
+  .txInfo { min-height: 0; }
+  .txScreenHead { margin-bottom: -4px; } .txTitle { display: none; } .txScreenHead .badge { font-size: 11px; padding: 1px 8px; margin-left: auto; }
+  .txTools { margin-top: 4px; }
+  .txCenter { gap: 4px; }
+  .txScreen { gap: 3px; }
+  .txInfo { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-size: 11px; }
+  .txLeds { font-size: 12px; }
+  .txEnc > button { min-height: 36px; min-width: 52px; font-size: 18px; }
+  .txEnc .txk { min-width: 46px; min-height: 46px; font-size: 12px; }
+  #tab-tx { padding-top: 2px; }
+}
+
+/* phone, portrait: screen sticks to the top, pad below it */
+@media (orientation: portrait) and (max-width: 700px) {
+  #tab-tx { --stick: calc((100vw - 48px) / 2); --key: 44px; --oledW: min(calc(100vw - 32px), 320px); }
+  .txPad { grid-template-columns: 1fr 1fr; gap: 10px; }
+  .txSide, .txCenter { display: contents; }
+  .txScreen { grid-column: 1 / -1; grid-row: 1; position: sticky; top: 0; z-index: 5; width: auto;
+    margin: 0 -12px; padding: 6px 12px; border-bottom: 1px solid var(--line); box-shadow: 0 4px 8px rgba(0,0,0,.18); } /* full width: nothing shows beside or above it */
+  .txEnc { grid-column: 1 / -1; grid-row: 2; justify-self: center; }
+  .txLeft .txShoulder { grid-column: 1; grid-row: 3; }
+  .txRight .txShoulder { grid-column: 2; grid-row: 3; }
+  .txLeft .txStick { grid-column: 1; grid-row: 4; }
+  .txRight .txStick { grid-column: 2; grid-row: 4; }
+  .txDpad { grid-column: 1; grid-row: 5; justify-self: center; }
+  .txFkeys { grid-column: 2; grid-row: 5; align-self: center; }
+  .txInfo { min-height: 0; }
+}
+body.devtx main:has(#tab-tx:not(.hidden)) { max-width: 1600px; }
+body.devtx main:has(#tab-tx:not(.hidden)) { padding-left: 0; padding-right: 0; }
+button.armedHold { border-color: var(--bad); color: var(--bad); font-weight: 600; }
+
+/* phone: the header scrolls away, tabs (and the receiver's STOP) stay in a bar at the bottom */
+@media (max-width: 700px), (orientation: landscape) and (max-height: 560px) {
+  html { scroll-padding-bottom: 60px; }
+  header { position: static; }
+  body { --bar: 54px; padding-bottom: calc(var(--bar) + env(safe-area-inset-bottom, 0px)); }
+  nav { position: fixed; left: 0; right: 0; bottom: 0; z-index: 6; height: calc(var(--bar) + env(safe-area-inset-bottom, 0px));
+    padding: 6px 10px env(safe-area-inset-bottom, 0px); background: var(--card); border-top: 1px solid var(--line); }
+  nav button { border: none; border-radius: 8px; height: 42px; padding: 6px 12px; font-size: 14px; background: none; color: var(--muted); }
+  #log { white-space: pre-wrap; overflow-wrap: anywhere; }
+  nav button.active { background: none; color: var(--accent); font-weight: 600; }
+  #btnStop { position: fixed; right: 10px; bottom: calc(6px + env(safe-area-inset-bottom, 0px)); height: 42px; z-index: 7; padding: 6px 12px; }
+}
+
+/* touch screen: holding a button must not select text or open a menu; the log and the inputs stay selectable */
+@media (pointer: coarse) {
+  body { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; -webkit-tap-highlight-color: transparent; }
+  #log, input { -webkit-user-select: text; user-select: text; }
+  button { touch-action: manipulation; }
+  .txk { touch-action: none; } /* a held key is not taken over by scrolling */
+}
+
+/* receiver battery simulated for tests */
+.badge.sim { background: var(--warn); color: var(--card); }
+
+/* firmware update, receiver pairing code */
+.otaCard .note b { color: var(--text); }
+.otaCard progress { width: 100%; height: 14px; accent-color: var(--accent); }
+
+/* short names in the bottom bar of a phone */
+.narrowTxt { display: none; }
+@media (max-width: 700px), (orientation: landscape) and (max-height: 560px) {
+  .wideTxt { display: none; } .narrowTxt { display: inline; }
+  #btnStop { min-width: 76px; }
+}
+@media (max-width: 400px) { nav { padding-left: 4px; gap: 0; } nav button { padding: 6px 8px; } }
+.rfNote { display: none; } body.rflink .rfNote { display: block; }
+</style>
+</head>
+<body>
+<header>
+  <h1><svg class="logo" viewBox="0 0 92.2 51.9" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M13.67 0.96 L12.25 1.49 L10.91 2.12 L9.65 2.86 L8.45 3.70 L7.34 4.64 L6.30 5.67 L5.34 6.79 L4.46 8.00 L3.65 9.29 L2.93 10.66 L2.28 12.11 L1.71 13.63 L1.23 15.22 L0.82 16.88 L0.49 18.59 L0.25 20.37 L0.08 22.20 L0.00 24.09 L0.00 26.02 L0.08 28.00 L1.08 40.00 L1.27 41.46 L1.55 42.83 L1.94 44.12 L2.43 45.31 L3.00 46.41 L3.65 47.42 L4.37 48.33 L5.16 49.15 L6.01 49.86 L6.91 50.47 L7.85 50.98 L8.83 51.38 L9.85 51.66 L10.89 51.84 L11.94 51.90 L13.01 51.85 L14.08 51.68 L15.15 51.39 L16.20 50.98 L17.24 50.44 L18.26 49.78 L19.24 48.98 L20.18 48.06 L21.08 47.00 L29.08 36.00 L63.08 36.00 L71.08 47.00 L71.98 48.06 L72.93 48.98 L73.91 49.78 L74.93 50.44 L75.97 50.98 L77.02 51.39 L78.09 51.68 L79.16 51.85 L80.22 51.90 L81.28 51.84 L82.32 51.66 L83.33 51.38 L84.32 50.98 L85.26 50.47 L86.16 49.86 L87.01 49.15 L87.80 48.33 L88.52 47.42 L89.17 46.41 L89.74 45.31 L90.22 44.12 L90.61 42.83 L90.90 41.46 L91.08 40.00 L92.08 28.00 L92.17 26.02 L92.17 24.09 L92.09 22.20 L91.92 20.37 L91.68 18.59 L91.35 16.88 L90.94 15.22 L90.45 13.63 L89.89 12.11 L89.24 10.66 L88.51 9.29 L87.71 8.00 L86.83 6.79 L85.87 5.67 L84.83 4.64 L83.71 3.70 L82.52 2.86 L81.26 2.12 L79.91 1.49 L78.50 0.96 L77.00 0.55 L75.44 0.25 L73.80 0.06 L72.08 0.00 L20.08 0.00 L18.37 0.06 L16.73 0.25 L15.16 0.55Z M17.39 12.47 L17.56 12.11 L17.76 11.78 L17.99 11.46 L18.26 11.17 L18.55 10.91 L18.86 10.67 L19.20 10.47 L19.55 10.30 L19.92 10.17 L20.30 10.08 L20.69 10.02 L21.08 10.00 L33.08 10.00 L33.48 10.02 L33.86 10.08 L34.25 10.17 L34.61 10.30 L34.97 10.47 L35.31 10.67 L35.62 10.91 L35.91 11.17 L36.18 11.46 L36.41 11.78 L36.61 12.11 L36.78 12.47 L36.91 12.84 L37.01 13.22 L37.06 13.61 L37.08 14.00 L37.08 26.00 L37.06 26.39 L37.01 26.78 L36.91 27.16 L36.78 27.53 L36.61 27.89 L36.41 28.22 L36.18 28.54 L35.91 28.83 L35.62 29.09 L35.31 29.33 L34.97 29.53 L34.61 29.70 L34.25 29.83 L33.86 29.92 L33.48 29.98 L33.08 30.00 L21.08 30.00 L20.69 29.98 L20.30 29.92 L19.92 29.83 L19.55 29.70 L19.20 29.53 L18.86 29.33 L18.55 29.09 L18.26 28.83 L17.99 28.54 L17.76 28.22 L17.56 27.89 L17.39 27.53 L17.26 27.16 L17.16 26.78 L17.10 26.39 L17.08 26.00 L17.08 14.00 L17.10 13.61 L17.16 13.22 L17.26 12.84Z M55.26 12.84 L55.39 12.47 L55.56 12.11 L55.76 11.78 L55.99 11.46 L56.26 11.17 L56.55 10.91 L56.86 10.67 L57.20 10.47 L57.55 10.30 L57.92 10.17 L58.30 10.08 L58.69 10.02 L59.08 10.00 L71.08 10.00 L71.48 10.02 L71.86 10.08 L72.25 10.17 L72.61 10.30 L72.97 10.47 L73.31 10.67 L73.62 10.91 L73.91 11.17 L74.18 11.46 L74.41 11.78 L74.61 12.11 L74.78 12.47 L74.91 12.84 L75.01 13.22 L75.06 13.61 L75.08 14.00 L75.08 26.00 L75.06 26.39 L75.01 26.78 L74.91 27.16 L74.78 27.53 L74.61 27.89 L74.41 28.22 L74.18 28.54 L73.91 28.83 L73.62 29.09 L73.31 29.33 L72.97 29.53 L72.61 29.70 L72.25 29.83 L71.86 29.92 L71.48 29.98 L71.08 30.00 L59.08 30.00 L58.69 29.98 L58.30 29.92 L57.92 29.83 L57.55 29.70 L57.20 29.53 L56.86 29.33 L56.55 29.09 L56.26 28.83 L55.99 28.54 L55.76 28.22 L55.56 27.89 L55.39 27.53 L55.26 27.16 L55.16 26.78 L55.10 26.39 L55.08 26.00 L55.08 14.00 L55.10 13.61 L55.16 13.22Z M31.50 19.12 L31.39 18.69 L31.24 18.28 L31.05 17.88 L30.83 17.50 L30.56 17.15 L30.27 16.82 L29.94 16.52 L29.58 16.26 L29.21 16.03 L28.81 15.84 L28.39 15.69 L27.96 15.59 L27.52 15.52 L27.08 15.50 L26.64 15.52 L26.21 15.59 L25.78 15.69 L25.36 15.84 L24.96 16.03 L24.58 16.26 L24.23 16.52 L23.90 16.82 L23.61 17.15 L23.34 17.50 L23.12 17.88 L22.93 18.28 L22.78 18.69 L22.67 19.12 L22.61 19.56 L22.58 20.00 L22.61 20.44 L22.67 20.88 L22.78 21.31 L22.93 21.72 L23.12 22.12 L23.34 22.50 L23.61 22.85 L23.90 23.18 L24.23 23.48 L24.58 23.74 L24.96 23.97 L25.36 24.16 L25.78 24.31 L26.21 24.41 L26.64 24.48 L27.08 24.50 L27.52 24.48 L27.96 24.41 L28.39 24.31 L28.81 24.16 L29.21 23.97 L29.58 23.74 L29.94 23.48 L30.27 23.18 L30.56 22.85 L30.83 22.50 L31.05 22.12 L31.24 21.72 L31.39 21.31 L31.50 20.88 L31.56 20.44 L31.58 20.00 L31.56 19.56Z M69.56 19.56 L69.50 19.12 L69.39 18.69 L69.24 18.28 L69.05 17.88 L68.83 17.50 L68.56 17.15 L68.27 16.82 L67.94 16.52 L67.58 16.26 L67.21 16.03 L66.81 15.84 L66.39 15.69 L65.96 15.59 L65.52 15.52 L65.08 15.50 L64.64 15.52 L64.21 15.59 L63.78 15.69 L63.36 15.84 L62.96 16.03 L62.58 16.26 L62.23 16.52 L61.90 16.82 L61.61 17.15 L61.34 17.50 L61.12 17.88 L60.93 18.28 L60.78 18.69 L60.67 19.12 L60.61 19.56 L60.58 20.00 L60.61 20.44 L60.67 20.88 L60.78 21.31 L60.93 21.72 L61.12 22.12 L61.34 22.50 L61.61 22.85 L61.90 23.18 L62.23 23.48 L62.58 23.74 L62.96 23.97 L63.36 24.16 L63.78 24.31 L64.21 24.41 L64.64 24.48 L65.08 24.50 L65.52 24.48 L65.96 24.41 L66.39 24.31 L66.81 24.16 L67.21 23.97 L67.58 23.74 L67.94 23.48 L68.27 23.18 L68.56 22.85 L68.83 22.50 L69.05 22.12 L69.24 21.72 L69.39 21.31 L69.50 20.88 L69.56 20.44 L69.58 20.00Z"/></svg>LukeRC</h1>
+  <div class="seg devSel" id="devSel"><button data-dev="tx">Nadajnik</button><button data-dev="rx">Odbiornik</button></div>
+  <span id="devinfo">nie połączono</span>
+  <span class="spacer"></span>
+  <button id="btnStop" class="stop rxOnly" disabled title="Gaz na 0, serwa na środek, koniec ruchu testowego i wirtualnego pada. Połączenie zostaje.">STOP<span class="wideTxt"> gaz i serwa</span></button>
+  <button id="btnApp" class="primary hidden">Połącz (USB)</button>
+  <button id="btnBleRe" class="primary hidden" title="To samo urządzenie co ostatnio, bez okna wyboru">Połącz ponownie</button>
+  <button id="btnBle" title="Web Bluetooth: telefon albo komputer z Bluetooth, odbiornik rozgłasza się jako LukeFlyRX">Połącz przez Bluetooth</button>
+  <button id="btnConnectAll" title="Bez filtra USB: pokazuje wszystkie porty szeregowe">Połącz (wszystkie porty)</button>
+  <button id="btnConnect" class="primary">Połącz</button>
+</header>
+<nav>
+  <button data-tab="tx" class="txOnly">Nadajnik</button>
+  <button data-tab="dash" class="rxOnly active">Pulpit</button>
+  <button data-tab="pad" id="tabPadBtn" class="rxOnly hidden"><span class="wideTxt">Wirtualny pad</span><span class="narrowTxt">Pad</span></button>
+  <button data-tab="set">Ustawienia</button>
+  <button data-tab="log">Log</button>
+</nav>
+<main>
+  <div class="note warnbox devWarn hidden" id="devWarn"><span id="devWarnTxt"></span> <button id="devWarnBtn" class="primary">Przełącz</button></div>
+  <div class="note warnbox hidden" id="pairHelp"><b id="pairHelpT"></b><ol id="pairHelpL"></ol></div>
+  <div id="nosupport" class="hidden">
+    Ta przeglądarka nie obsługuje ani Web Serial, ani Web Bluetooth. Użyj Chrome lub Edge na komputerze albo Chrome na Androidzie (Bluetooth).
+  </div>
+
+  <div id="tab-dash">
+    <div class="note warnbox hidden" id="rfBanner">Steruje nadajnik (nRF24): serwa i gaz z drążków, komendy ruchu ze strony i STOP są zablokowane. Gaz wyłączysz na nadajniku: rozbrojenie LB+RB 1,2 s albo F1 lub enkoder przytrzymane 2 s. Brak ramek: po 0,2 s serwa na środek, po 0,5 s gaz 0.</div>
+    <div class="tiles stat">
+      <div class="tile"><div class="k">Bateria</div><div class="v" id="tBat">–</div><div class="s" id="tBatS">z dzielnika</div></div>
+      <div class="tile"><div class="k">Gaz</div><div class="v" id="tThr">–</div><div class="s" id="tMode">tryb –</div></div>
+      <div class="tile"><div class="k">Radio</div><div class="v" id="tNrf">–</div><div class="s" id="tNrfS">nRF24</div></div>
+      <div class="tile"><div class="k">Czujniki</div><div class="v" id="tI2cN">–</div><div class="s" id="tI2c">MPU · BMP (I2C)</div></div>
+      <div class="tile wide"><div class="k">Połączenie ze stroną</div><div class="v" id="tAge">–</div><div class="s" id="tLinkS">ostatnie dane</div></div>
+    </div>
+
+    <section class="card">
+      <h2>Czujniki</h2>
+      <div class="btnrow">
+        <button id="btnGcal" disabled title="Połóż płytkę nieruchomo, pomiar trwa 1 s">Zeruj żyroskop</button>
+        <button id="btnAlt0" disabled>Zeruj wysokość</button>
+      </div>
+      <div class="note gap" id="gcalMsg">Zerowanie żyroskopu: płytka nieruchomo, pomiar 1 s.</div>
+      <div class="tiles sens">
+        <div class="tile"><div class="k">Akcelerometr [<span class="unit">g</span>]</div><div class="v sm" id="tAcc">–</div><div class="s" id="tAccS">X / Y / Z</div></div>
+        <div class="tile"><div class="k">Żyroskop [<span class="unit">°/s</span>]</div><div class="v sm" id="tGyr">–</div><div class="s" id="tGyrS">X / Y / Z</div></div>
+        <div class="tile"><div class="k">Temp. żyroskopu</div><div class="v" id="tImuT">–</div><div class="s" id="tImuS">MPU</div></div>
+        <div class="tile"><div class="k">Wysokość wzgl.</div><div class="v" id="tAlt">–</div><div class="s"><span class="baroN">BMP</span> · od startu / zerowania</div></div>
+        <div class="tile"><div class="k">Ciśnienie</div><div class="v" id="tHpa">–</div><div class="s baroN">BMP</div></div>
+        <div class="tile"><div class="k">Temp. barometru</div><div class="v" id="tBaroT">–</div><div class="s baroN">BMP</div></div>
+      </div>
+    </section>
+
+    <section class="card rfLock">
+      <h2>Serwa <span class="spacer"></span><button id="btnCenter" class="sm" disabled>Wszystko na środek</button></h2>
+      <div id="servos"><div class="note">Połącz się z odbiornikiem.</div></div>
+      <div class="note">0° = skalibrowany środek. „Wszystko na środek” i STOP ustawiają środek z trymem. Suwak ustawia serwo wprost, bez trymu.</div>
+    </section>
+
+    <section class="card">
+      <h2>Trymy <span class="spacer"></span><button id="trimZero" class="sm" disabled>Wyzeruj</button></h2>
+      <div id="trimRow" class="hidden">
+        <div class="trims">
+          <label><span>LH [°]</span><input type="number" id="trimLH" min="-20" max="20" step="0.5" disabled></label>
+          <label><span>RH [°]</span><input type="number" id="trimRH" min="-20" max="20" step="0.5" disabled></label>
+          <label><span>RV [°]</span><input type="number" id="trimRV" min="-20" max="20" step="0.5" disabled></label>
+        </div>
+      </div>
+      <div class="note" id="trimNote">Połącz się z odbiornikiem.</div>
+    </section>
+
+    <section class="card rfLock">
+      <h2>Gaz</h2>
+      <div class="row">
+        <label><input type="checkbox" id="thrArm" disabled> Pozwól na gaz</label>
+        <span class="note">Bez śmigła. Puszczenie suwaka nie zeruje gazu: użyj STOP albo przesuń na 0.</span>
+      </div>
+      <div class="row">
+        <input type="range" id="thrSlider" min="0" max="100" value="0" disabled style="flex:1">
+        <span id="thrVal" style="width:48px;text-align:right">0 %</span>
+      </div>
+      <div class="note" id="thrNote">Odbiornik sam zeruje gaz, gdy przez 10 s nie dostanie komendy; strona odświeża ją co 2 s, dopóki jest połączona.</div>
+    </section>
+
+    <details class="rxMore" id="rxHelp">
+      <summary>Jak to działa: STOP i Rozłącz</summary>
+      <ul class="note help">
+        <li><b>STOP</b>: gaz na 0 i serwa na środek przy sterowaniu ze strony, połączenie zostaje. Gdy steruje nadajnik, STOP jest nieaktywny.</li>
+        <li><b>Rozłącz</b>: to samo i koniec połączenia ze stroną. Łącza nadajnik–odbiornik nie przerywa.</li>
+      </ul>
+    </details>
+  </div>
+
+  <!-- settings: the same tab for both devices, each shows its own cards -->
+  <div id="tab-set" class="hidden">
+    <div class="note warnbox rfNote rxOnly">Ktoś teraz steruje (nadajnik albo wirtualny pad): kalibracja serw i silnik są zablokowane.</div>
+    <section class="card rfLock rxOnly" id="calCard">
+      <h2>Kalibracja serw <span id="calDirty" class="badge hidden">niezapisane</span></h2>
+      <label class="chk"><input type="checkbox" id="calArm" disabled> Pozwól na kalibrację</label>
+      <div class="seg full" id="calPick"></div>
+      <div class="calwarn">Uważaj na mechaniczny ogranicznik: serwo dociśnięte do oporu grzeje się i bierze duży prąd.
+        Najpierw bez popychacza/orczyka. Gdy serwo przestaje się ruszać albo brzęczy, cofnij suwak.</div>
+
+      <h3>1. Szukanie skrajnych położeń (surowy impuls)</h3>
+      <input type="range" id="calRaw" min="500" max="2500" step="5" value="1500" disabled>
+      <div class="btnrow steps">
+        <button class="sm" data-step="-10" disabled>−10</button>
+        <span class="num"><input type="number" id="calRawNum" min="500" max="2500" step="5" value="1500" disabled> µs</span>
+        <button class="sm" data-step="10" disabled>+10</button>
+      </div>
+      <div class="note">Ustaw bieżący impuls jako:</div>
+      <div class="btnrow">
+        <button id="calSetMin" disabled>MIN</button>
+        <button id="calSetCtr" disabled>ŚRODEK</button>
+        <button id="calSetMax" disabled>MAX</button>
+      </div>
+      <label class="chk"><input type="checkbox" id="calRev" disabled> Odwróć kierunek</label>
+      <div class="tiles calv">
+        <div class="tile"><div class="k">MIN</div><div class="v" id="cMin">–</div><div class="s" id="cMinS">µs</div></div>
+        <div class="tile"><div class="k">ŚRODEK</div><div class="v" id="cCtr">–</div><div class="s">µs</div></div>
+        <div class="tile"><div class="k">MAX</div><div class="v" id="cMax">–</div><div class="s" id="cMaxS">µs</div></div>
+        <div class="tile"><div class="k">Zakres</div><div class="v" id="cRange">–</div><div class="s" id="cRangeS">–</div></div>
+      </div>
+      <div class="bad hidden" id="calErr" style="margin-top:8px"></div>
+
+      <h3>2. Test zakresu (przez kalibrację)</h3>
+      <input type="range" id="calLog" min="-100" max="100" step="1" value="0" disabled>
+      <div class="scale"><span>−100</span><span id="calLogVal">0 %</span><span>+100</span></div>
+      <div class="btnrow">
+        <button id="calSweep" disabled>Ruch testowy</button>
+        <button id="calCenter" disabled>Środek</button>
+      </div>
+      <div class="btnrow">
+        <button id="calReset" disabled>Przywróć domyślne</button>
+        <button id="calSave" class="primary" disabled>Zapisz</button>
+      </div>
+      <div class="note">Kąty są szacunkowe (10 µs = 1°, jak w trymach). Zakres sterowania to MIN–MAX; środek nie musi być w połowie.</div>
+    </section>
+
+    <section class="card rfLock rxOnly">
+      <h2>Silnik</h2>
+      <div class="note">Tryb wyjścia:</div>
+      <div class="seg full"><button id="modeEsc" disabled>ESC (impuls)</button><button id="modeDc" disabled>DC (HR8833)</button></div>
+      <div id="dcBox" class="hidden">
+        <h3>Sterownik DC (HR8833)</h3>
+        <div class="note" id="dcLive">wypełnienie – · – Hz</div>
+        <div class="note">Częstotliwość PWM:</div>
+        <div class="seg full" id="dcFreqPick">
+          <button data-f="500">0,5k</button><button data-f="1000">1k</button><button data-f="2000">2k</button><button data-f="5000">5k</button><button data-f="10000">10k</button><button data-f="20000">20k</button>
+        </div>
+        <div class="grid2">
+          <label>Inna [Hz]<input type="number" id="dcFreq" min="500" max="20000" step="100" value="20000"></label>
+          <label>Start silnika [%]<input type="number" id="dcMin" min="0" max="90" step="5" value="50"></label>
+          <label>Rampa 0→100 [ms]<input type="number" id="dcRamp" min="0" max="2000" step="100" value="0"></label>
+          <label>Krzywa<span class="seg full" style="margin:0"><button id="dcLin">liniowa</button><button id="dcExp">kwadrat.</button></span></label>
+        </div>
+        <label class="chk"><input type="checkbox" id="dcIa2"> GP10 jako IA2 (wyłącza nRF24)</label>
+        <div id="dcIa2Box" class="hidden">
+          <div class="note" id="dcIa2Note">GP10 = IA2, nRF24 wyłączony</div>
+          <div class="grid2">
+            <label>Zanik<span class="seg full" style="margin:0"><button id="dcFast">szybki</button><button id="dcSlow">wolny</button></span></label>
+            <label>Kierunek<span class="seg full" style="margin:0"><button id="dcFwd">naprzód</button><button id="dcRev">wstecz</button></span></label>
+          </div>
+          <div class="btnrow"><button id="dcBrake" class="stop">Hamuj</button></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="card rxOnly">
+      <h2>Kod Bluetooth odbiornika</h2>
+      <div id="rxCodeRow" class="hidden">
+        <div class="note">Kod parowania: <b id="rxCodeNow"></b></div>
+        <div class="row">
+          <input id="rxCodeNew" inputmode="numeric" maxlength="6" placeholder="nowy kod" autocomplete="off" style="width:7em">
+          <button id="rxCodeSet">Zmień</button>
+          <button id="rxForget" class="sm">Usuń sparowane telefony</button>
+        </div>
+        <div class="note" id="rxCodeMsg"></div>
+      </div>
+      <div class="note" id="rxCodeNote"></div>
+    </section>
+
+    <section class="card otaCard" id="otaCard">
+      <h2>Aktualizacja <span class="spacer"></span><button id="otaCheck" class="sm" title="Sprawdź jeszcze raz, co jest na GitHubie">Sprawdź</button></h2>
+      <div class="note"><span id="otaWhere">W nadajniku</span>: <b id="otaCur">–</b></div>
+      <div class="note">Na GitHubie: <b id="otaNew">–</b> <span id="otaDesc"></span></div>
+      <div class="note warnbox hidden" id="otaFrame"></div>
+      <div class="btnrow"><button id="otaGo" disabled>Aktualizuj</button></div>
+      <progress id="otaBar" class="hidden" max="100" value="0"></progress>
+      <div class="note" id="otaMsg"></div>
+    </section>
+
+    <section class="card txOnly">
+      <h2>Przywracanie ustawień</h2>
+      <div class="btnrow">
+        <button id="txCalReset" title="Oba gimbale: pełny zakres, środek w połowie (zapisuje od razu). Na OLED: Menu › Sticks › Reset calib.">Reset kalibracji</button>
+        <button id="txFactory" title="Kasuje wszystkie ustawienia nadajnika i restartuje go. Na OLED: Menu › System › Factory reset">Ustawienia fabryczne</button>
+      </div>
+      <div class="note"><b>Reset kalibracji</b>: oba drążki wracają do pełnego zakresu. <b>Ustawienia fabryczne</b>: kasuje wszystkie ustawienia nadajnika i restartuje go; sparowane telefony zostają. Kliknij, a potem przytrzymaj 2 s.</div>
+    </section>
+
+    <details class="rxMore rxOnly" id="batSimRow">
+      <summary>Do testów: udawana bateria</summary>
+      <div class="row">
+        <label><input type="checkbox" id="batSim"> Udawaj baterię</label>
+        <label><input type="number" id="batSimMv" min="3000" max="17000" step="100" value="7800" style="width:6em"> mV</label>
+      </div>
+      <div class="note">Działa do restartu odbiornika. Nadajnik pokazuje wtedy „SIM” zamiast „RX”.</div>
+    </details>
+  </div>
+
+  <div id="tab-pad" class="hidden">
+    <section class="card">
+      <h2>Wirtualny pad <span class="spacer"></span><span class="badge" id="padState">rozbrojony</span></h2>
+      <div class="pads" id="padsHome">
+        <div class="pad" id="padL"><div class="cross"></div><div class="knob" id="knobL"></div><div class="padLbl">L · gaz / kierunek</div></div>
+        <div class="pad" id="padR"><div class="cross"></div><div class="knob" id="knobR"></div><div class="padLbl">R · lotki / wysokość</div></div>
+      </div>
+      <div class="padVals" id="padVals">LH 0 · LV 0 · RH 0 · RV 0</div>
+      <div class="btnrow padKeys planeOnly">
+        <button id="padJL">LB</button>
+        <button id="padArm" class="primary">Uzbrój (przytrzymaj)</button>
+        <button id="padJR">RB</button>
+      </div>
+      <div class="note planeOnly" id="padNote">Przytrzymaj „Uzbrój” 1 s. Ramki idą dopiero, gdy oba drążki są na środku. Drążki wracają na środek po puszczeniu; lewy w górę od środka = gaz 0–100 %. Zamknięcie strony, zmiana zakładki albo zerwanie BT = failsafe po 0,5 s.</div>
+    </section>
+    <section class="card planeOnly">
+      <h2>Odbiornik</h2>
+      <div class="tiles" id="padTel">
+        <div class="tile"><div class="k">Gaz</div><div class="v" id="ptThr">–</div><div class="s" id="ptMode">–</div></div>
+        <div class="tile"><div class="k">Źródło</div><div class="v" id="ptSrc">–</div><div class="s" id="ptFs">–</div></div>
+        <div class="tile"><div class="k">Lotki L / P</div><div class="v" id="ptAil">–</div><div class="s" id="ptAilS">µs</div></div>
+        <div class="tile"><div class="k">Wysokość / kier.</div><div class="v" id="ptEle">–</div><div class="s" id="ptEleS">µs</div></div>
+        <div class="tile wide"><div class="k">Bateria</div><div class="v" id="ptBat">–</div><div class="s" id="ptBatS">odbiornik</div></div>
+      </div>
+    </section>
+  </div>
+
+  <div id="tab-tx" class="hidden">
+    <div class="note warnbox" id="txBtNote">Bluetooth w nadajniku działa tylko przy wyłączonym łączu z odbiornikiem. Przy włączonym łączu użyj kabla USB.</div>
+    <div class="txPad">
+      <div class="txSide txLeft">
+        <div class="txShoulder" id="txSlotLB"></div>
+        <div class="txStick" id="txStickL"></div>
+        <div class="txDpad" id="txDpad">
+          <span></span><span id="txDU"></span><span></span>
+          <span id="txDL"></span><span class="txDc"></span><span id="txDR"></span>
+          <span></span><span id="txDD"></span><span></span>
+        </div>
+      </div>
+      <div class="txCenter">
+        <div class="txScreen">
+          <div class="txScreenHead"><span class="txTitle">LukeTX</span><span class="badge" id="txLink">nie połączono</span></div>
+          <div class="oledBox"><canvas id="txFb" class="oledfb hidden" width="128" height="64"></canvas><pre id="txOled" class="oled">
+
+
+
+</pre></div>
+          <div class="txLeds">
+            <span><span class="led" id="txD1"></span> D1 łącze</span>
+            <span><span class="led" id="txD2"></span> D2 bateria</span>
+          </div>
+          <div class="s txInfo" id="txInfo">–</div>
+        </div>
+        <div class="txEnc" id="txEncRow"><button id="txEncL" title="enkoder w lewo (1 zatrzask); Shift + klik = trym LH od razu">⟲</button><span id="txEncC"></span><button id="txEncR" title="enkoder w prawo (1 zatrzask); Shift + klik = trym LH od razu">⟳</button></div>
+      </div>
+      <div class="txSide txRight">
+        <div class="txShoulder" id="txSlotRB"></div>
+        <div class="txStick" id="txStickR"></div>
+        <div class="txFkeys" id="txSlotF"></div>
+      </div>
+    </div>
+    <div class="txTools">
+      <label class="chk"><input type="checkbox" id="txJoyOn"> Drążki ze strony</label>
+      <label class="chk emuChk"><input type="checkbox" id="txEmu"> Emulacja</label>
+      <span id="txEmuOpts" class="hidden">
+        <label>bat. TX <input type="number" id="txEmuBatt" min="5000" max="9000" step="100" value="7800" style="width:5.5em"> mV</label>
+        <button id="txEmuLost">Symuluj utratę łącza</button>
+      </span>
+      <span class="padVals" id="txVals"></span>
+    </div>
+    <details class="txHelp" id="txHelp"><summary>Jak to działa</summary>
+      <ul class="note help">
+        <li><b>Przyciski</b> działają jak fizyczne: trzymasz = wciśnięty.</li>
+        <li><b>Uzbrojenie i rozbrojenie</b>: LB+RB razem 1,2 s (to samo co F2). Uzbroić można też w Menu › Radio › Arm, a rozbroić na ekranie lotnym: F1 albo enkoder bez obrotu przez 2 s.</li>
+        <li><b>Łącze</b> włącz / wyłącz: LB 1 s, puść, potem w ciągu 2 s sam RB 1 s. Albo Menu › Radio › Link.</li>
+        <li><b>F1</b> krótko = przełącznik F1 (ON / OFF).</li>
+        <li><b>Enkoder</b>: strzałka = jeden ząbek, środek = klik.</li>
+        <li><b>Ekrany lotne</b>: obrót = ekran (główny, drążki, telemetria, Menu), klik na ekranie Menu = wejście do menu. Klik na głównym = wybór: trym LH, A1, nic; wybrane zmienia obrót, po 5 s bez ruchu wybór gaśnie. Shift + klik strzałki = trym LH od razu (tylko na stronie).</li>
+        <li><b>Krzyżak</b>: trymy RV i RH, tylko na ekranie głównym.</li>
+        <li><b>Menu i ustawienia</b>: obrót = wybór pola, klik = edycja / zapis, przytrzymanie enkodera 0,6 s albo F1 = anuluj / wstecz, F1 długo = wyjście z menu.</li>
+        <li><b>Drążki ze strony</b> zastępują gimbale (martwa strefa, expo i limit nadajnika działają).</li>
+        <li><b>Emulacja</b>: goły moduł bez płytki. Fizyczne wejścia są ignorowane, radio nie nadaje, odbiornik jest symulowany. Wyłącza się po rozłączeniu i restarcie.</li>
+      </ul>
+    </details>
+  </div>
+
+  <div id="tab-log" class="hidden">
+    <div id="log"></div>
+    <div id="logCtl">
+      <div class="cmdline">
+        <input id="cmd" placeholder="komenda, np. help" autocomplete="off">
+        <button id="btnSend" disabled>Wyślij</button>
+      </div>
+      <div class="row tight">
+        <label><input type="checkbox" id="showJson"> Pokaż linie JSON</label>
+        <span class="spacer"></span>
+        <button id="btnCopy" class="sm" title="Kopiuje cały log do schowka">Kopiuj log</button>
+        <button id="btnClear" class="sm" title="Czyści tylko widok, nic nie wysyła do ESP">Wyczyść log</button>
+      </div>
+      <details id="adv">
+        <summary>Zaawansowane</summary>
+        <div class="row">
+          <button id="btnBleOff" class="sm" disabled title="ESP przestaje się rozgłaszać do restartu (odłączenie zasilania). Przed lotem, żeby nie zakłócać nRF24.">Wyłącz BT w ESP do restartu</button>
+          <button id="btnBleAll" class="sm" title="Lista wszystkich urządzeń Bluetooth w pobliżu, bez filtra (gdy urządzenie nie pojawia się na zwykłej liście)">Bluetooth: pokaż wszystkie</button>
+          <button id="btnUsb" class="sm" title="WebUSB: na wielu telefonach Android sterownik systemu trzyma port i połączenie się nie uda">Połącz przez USB (Android)</button>
+          <button id="btnUsbReset" class="sm" disabled title="Tylko przy połączeniu przez USB (Android): zwykły reset ESP do programu, potem połącz ponownie">Reset ESP</button>
+        </div>
+      </details>
+    </div>
+  </div>
+</main>
+
+<!-- Classic scripts in this order (no modules, so the page works from file://) -->
+<script>
+// LukeRC config page: Shared state and helpers. Loaded first; all files share the global scope (classic scripts, no modules: works from file://).
+"use strict";
+
+const $ = (id) => document.getElementById(id);
+let port = null, writer = null, reader = null, connected = false;
+let attempt = null; // port being opened; not the current one until open() succeeds
+let closing = null; // promise while "Rozłącz" is finishing
+let pairHelp = ""; // "failed" / "forgot": pairing steps shown under the header while not connected
+let notice = ""; // shown at the top while not connected: why the last connection ended or failed
+let lastPortBle = false; // the last session was over Bluetooth
+let info = null, lastStatus = null, lastRxMs = 0;
+let thrTarget = 0, thrKeepalive = null;
+const pendingServo = {};
+let servoTimer = null;
+
+let devMode = localStorage.getItem("lukeRcDev") === "rx" ? "rx" : "tx"; // page mode: transmitter or receiver, chosen before connecting
+const lastBle = { tx: null, rx: null }; // for "Połącz ponownie" without the chooser, by device kind
+let otaBusy = false; // firmware update running (ota.js)
+let cal = null, calSaved = true, calSel = 0;
+const US_TO_DEG = 0.1; // 10 us = 1 degree, same as TRIM_US_PER_DEG in the firmware (approximate, servos differ)
+function num(v, d) { return v.toFixed(d).replace(/^-(0(\.0*)?)$/, "$1").replace(".", ",").replace("-", "−"); } // shown numbers, Polish
+function degText(v) { return (v > 0.04 ? "+" : "") + num(v, 1) + "°"; }
+
+// Android (or no Web Serial): the Bluetooth button is the main one
+const PREFER_BLE = /Android/i.test(navigator.userAgent) || !("serial" in navigator);
+</script>
+<script>
+// LukeRC config page: Log tab.
+"use strict";
+
+// ---------- log ----------
+function log(text, cls) {
+  const el = $("log");
+  const line = document.createElement("div");
+  if (cls) line.className = cls;
+  line.textContent = text;
+  el.appendChild(line);
+  while (el.childNodes.length > 800) el.removeChild(el.firstChild);
+  el.scrollTop = el.scrollHeight;
+}
+</script>
+<script>
+// LukeRC config page: USB CDC-ACM serial port over WebUSB.
+// Fallback for Chrome on Android, where Web Serial lists no USB devices.
+// Mimics the parts of SerialPort that serial.js uses: open(), readable, writable, close(), getInfo().
+// No external libraries.
+"use strict";
+
+const CDC_CLASS_COMM = 0x02;
+const CDC_CLASS_DATA = 0x0a;
+const CDC_SET_LINE_CODING = 0x20;
+const CDC_SET_CONTROL_LINE_STATE = 0x22;
+
+class UsbSerialPort {
+  constructor(device) {
+    this.device = device;
+    this.readable = null;
+    this.writable = null;
+    this.commIf = null;
+    this.dataIf = null;
+    this.epIn = null;
+    this.epOut = null;
+    this.packetIn = 64;
+    this.closing = false;
+    this.stats = { tx: 0, rx: 0, outs: 0, inStatus: "-", rawLogged: 0 };
+    this.statsTimer = null;
+  }
+
+  // all = true: no vendor filter
+  static async request(all) {
+    const device = await navigator.usb.requestDevice({ filters: all ? [] : [{ vendorId: 0x303a }] });
+    return new UsbSerialPort(device);
+  }
+
+  getInfo() {
+    return { usbVendorId: this.device.vendorId, usbProductId: this.device.productId };
+  }
+
+  describe() {
+    const h = (n) => "0x" + n.toString(16).padStart(4, "0");
+    return `${this.device.productName || "?"} (${this.device.manufacturerName || "?"}), VID ${h(this.device.vendorId)} PID ${h(this.device.productId)}, ` +
+      `interfejs komunikacyjny ${this.commIf === null ? "brak" : this.commIf}, danych ${this.dataIf}, EP IN ${this.epIn} OUT ${this.epOut}`;
+  }
+
+  findInterfaces() {
+    const cfg = this.device.configuration;
+    for (const itf of cfg.interfaces) {
+      for (const alt of itf.alternates) {
+        if (alt.interfaceClass === CDC_CLASS_COMM && this.commIf === null) this.commIf = itf.interfaceNumber;
+        if (alt.interfaceClass === CDC_CLASS_DATA && this.dataIf === null) {
+          const inEp = alt.endpoints.find((e) => e.direction === "in" && e.type === "bulk");
+          const outEp = alt.endpoints.find((e) => e.direction === "out" && e.type === "bulk");
+          if (inEp && outEp) {
+            this.dataIf = itf.interfaceNumber;
+            this.epIn = inEp.endpointNumber;
+            this.epOut = outEp.endpointNumber;
+            this.packetIn = inEp.packetSize || 64;
+          }
+        }
+      }
+    }
+    if (this.dataIf === null) throw new Error("urządzenie nie ma interfejsu CDC Data z endpointami bulk");
+  }
+
+  async control(request, value, data) {
+    if (this.commIf === null) return;
+    const setup = { requestType: "class", recipient: "interface", request, value, index: this.commIf };
+    const r = await this.device.controlTransferOut(setup, data);
+    if (r.status !== "ok") throw new Error("control transfer 0x" + request.toString(16) + ": " + r.status);
+  }
+
+  // Everything the browser reports about the device, before any claim (phone diagnostics).
+  logDescriptors() {
+    const d = this.device;
+    const h = (n) => "0x" + n.toString(16).padStart(2, "0");
+    log(`USB: ${d.productName || "?"} (${d.manufacturerName || "?"}), VID ${h(d.vendorId)} PID ${h(d.productId)}, ` +
+      `konfiguracja ${d.configuration ? d.configuration.configurationValue : "brak"} z ${d.configurations.length}`);
+    if (!d.configuration) return;
+    for (const itf of d.configuration.interfaces) {
+      const alts = itf.alternates.map((a) =>
+        `alt ${a.alternateSetting} klasa ${h(a.interfaceClass)}/${h(a.interfaceSubclass)}/${h(a.interfaceProtocol)} EP [` +
+        a.endpoints.map((e) => `${e.endpointNumber} ${e.direction} ${e.type}`).join(", ") + "]").join("; ");
+      log(`  interfejs ${itf.interfaceNumber}${itf.claimed ? " (zajęty)" : ""}: ${alts}`);
+    }
+  }
+
+  async claim(n, what) {
+    try {
+      await this.device.claimInterface(n);
+      log(`  claim interfejsu ${n} (${what}): OK`);
+      return true;
+    } catch (e) {
+      log(`! claim interfejsu ${n} (${what}): ${e.name} – ${e.message}`, "bad");
+      return false;
+    }
+  }
+
+  async claimAll() {
+    let ok = await this.claim(this.dataIf, "CDC Data");
+    if (this.commIf !== null && this.commIf !== this.dataIf) await this.claim(this.commIf, "CDC komunikacja");
+    return ok;
+  }
+
+  async open({ baudRate = 115200 } = {}) {
+    const d = this.device;
+    await d.open();
+    if (d.configuration === null) await d.selectConfiguration(1);
+    this.logDescriptors();
+    this.findInterfaces();
+    if (!(await this.claimAll())) {
+      log("  reset urządzenia USB i ponowna próba…");
+      try {
+        await d.reset();
+        if (d.configuration === null) await d.selectConfiguration(1);
+      } catch (e) { log("! reset USB: " + e.name + " – " + e.message, "bad"); }
+      if (!(await this.claimAll())) {
+        try { await d.close(); } catch (e) {}
+        throw new Error("nie można przejąć interfejsu CDC Data " + this.dataIf +
+          " (inna aplikacja albo sterownik Androida trzyma port; zamknij Serial USB Terminal, odłącz i podłącz ESP)");
+      }
+    }
+
+    // 115200 8N1. Then DTR=1, RTS=0 once: on the ESP32-C3 USB Serial/JTAG a reset
+    // needs RTS, so this only tells the chip a terminal is open. Never toggle RTS here.
+    const lc = new ArrayBuffer(7);
+    const v = new DataView(lc);
+    v.setUint32(0, baudRate, true);
+    v.setUint8(4, 0); // 1 stop bit
+    v.setUint8(5, 0); // no parity
+    v.setUint8(6, 8); // 8 data bits
+    try {
+      await this.control(CDC_SET_LINE_CODING, 0, lc);
+      await this.control(CDC_SET_CONTROL_LINE_STATE, 0x01, undefined); // bit0 DTR=1, bit1 RTS=0
+    } catch (e) {
+      log("! ustawienie linii USB: " + e.message + " (próbuję dalej)", "bad");
+    }
+
+    log(`  odczyt: transferIn(EP ${this.epIn}, ${this.packetIn}), zapis: transferOut(EP ${this.epOut})`);
+    const self = this;
+    // Every 2 s until the first byte arrives, then once: shows whether anything flows at all.
+    this.statsTimer = setInterval(() => {
+      const st = self.stats;
+      log(`USB: wysłano ${st.tx} B, odebrano ${st.rx} B, ostatni transferIn: ${st.inStatus}`);
+      if (st.rx > 0) { clearInterval(self.statsTimer); self.statsTimer = null; }
+      else if (st.tx > 0) log("  brak danych z ESP: jeśli trwa, kliknij „Reset ESP” w zakładce Log albo odłącz i podłącz kabel", "bad");
+    }, 2000);
+    this.readable = new ReadableStream({
+      async pull(ctrl) {
+        for (;;) {
+          if (self.closing) { ctrl.close(); self.readable = null; return; }
+          let r;
+          try {
+            r = await self.device.transferIn(self.epIn, self.packetIn);
+            self.stats.inStatus = r.status + (r.data ? " " + r.data.byteLength + " B" : "");
+          } catch (e) {
+            self.stats.inStatus = "błąd: " + e.message;
+            if (!self.closing) log("! transferIn: " + e.name + " – " + e.message, "bad");
+            self.readable = null;
+            ctrl.error(e);
+            return;
+          }
+          if (r.status === "stall") { await self.device.clearHalt("in", self.epIn); continue; }
+          if (r.data && r.data.byteLength) {
+            self.stats.rx += r.data.byteLength;
+            if (self.stats.rawLogged < 3) {
+              self.stats.rawLogged++;
+              const txt = new TextDecoder().decode(new Uint8Array(r.data.buffer, r.data.byteOffset, r.data.byteLength));
+              log("USB surowe: " + JSON.stringify(txt.slice(0, 200)));
+            }
+            ctrl.enqueue(new Uint8Array(r.data.buffer, r.data.byteOffset, r.data.byteLength));
+            return;
+          }
+        }
+      },
+      cancel() { self.closing = true; }
+    });
+    this.writable = new WritableStream({
+      async write(chunk) {
+        const r = await self.device.transferOut(self.epOut, chunk);
+        self.stats.tx += r.bytesWritten || 0;
+        if (self.stats.outs++ < 3) log(`USB transferOut: ${r.status}, ${r.bytesWritten} B`);
+        if (r.status !== "ok") throw new Error("transferOut: " + r.status);
+      }
+    });
+  }
+
+  // Normal reset into the application (like esptool hard reset): DTR=0 RTS=1, 100 ms, DTR=0 RTS=0.
+  // The C3 re-enumerates afterwards, so the page loses the connection and you connect again.
+  async hardReset() {
+    await this.control(CDC_SET_CONTROL_LINE_STATE, 0x02, undefined); // RTS=1, DTR=0
+    await new Promise((r) => setTimeout(r, 100));
+    await this.control(CDC_SET_CONTROL_LINE_STATE, 0x00, undefined); // RTS=0, DTR=0
+  }
+
+  async close() {
+    this.closing = true;
+    if (this.statsTimer) { clearInterval(this.statsTimer); this.statsTimer = null; }
+    try { if (this.commIf !== null) await this.control(CDC_SET_CONTROL_LINE_STATE, 0x00, undefined); } catch (e) {}
+    for (const n of [this.dataIf, this.commIf]) {
+      if (n === null) continue;
+      try { await this.device.releaseInterface(n); } catch (e) {}
+    }
+    try { await this.device.close(); } catch (e) {}
+    this.readable = this.writable = null;
+  }
+}
+</script>
+<script>
+// LukeRC config page: serial port over Bluetooth LE (Nordic UART Service), Web Bluetooth.
+// Main way to connect from a phone: no cable, no Android USB drivers in the way.
+// Mimics the parts of SerialPort that serial.js uses: open(), readable, writable, close(), getInfo().
+"use strict";
+
+const NUS_SERVICE = "6e400001-b5a3-f393-e0a9-e50e24dcca9e";
+const NUS_RX = "6e400002-b5a3-f393-e0a9-e50e24dcca9e"; // we write commands here
+const NUS_TX = "6e400003-b5a3-f393-e0a9-e50e24dcca9e"; // ESP notifies console output here
+const BLE_CHUNK = 20; // safe without knowing the negotiated MTU
+
+class BleSerialPort {
+  constructor(device) {
+    this.device = device;
+    this.readable = null;
+    this.writable = null;
+    this.rx = null;
+    this.tx = null;
+    this.onNotify = null;
+    this.onGone = null;
+  }
+
+  // all = true: every Bluetooth device nearby (diagnostics, when the filtered list is empty)
+  static async request(all) {
+    const device = await navigator.bluetooth.requestDevice(all
+      ? { acceptAllDevices: true, optionalServices: [NUS_SERVICE] }
+      : { filters: [{ namePrefix: devMode === "tx" ? "LukeTX" : "LukeFlyRX" }], optionalServices: [NUS_SERVICE] });
+    return new BleSerialPort(device);
+  }
+
+  getInfo() { return { ble: this.device.name || this.device.id }; }
+
+  describe() { return `${this.device.name || "?"} (Bluetooth, Nordic UART)`; }
+
+  async open() {
+    const server = await this.device.gatt.connect();
+    const svc = await server.getPrimaryService(NUS_SERVICE);
+    this.rx = await svc.getCharacteristic(NUS_RX);
+    this.tx = await svc.getCharacteristic(NUS_TX);
+
+    const self = this;
+    this.readable = new ReadableStream({
+      start(ctrl) {
+        self.onNotify = (ev) => {
+          const v = ev.target.value;
+          ctrl.enqueue(new Uint8Array(v.buffer.slice(v.byteOffset, v.byteOffset + v.byteLength)));
+        };
+        self.onGone = () => {
+          self.readable = null;
+          try { ctrl.error(new Error("Bluetooth rozłączony")); } catch (e) {}
+        };
+        self.tx.addEventListener("characteristicvaluechanged", self.onNotify);
+        self.device.addEventListener("gattserverdisconnected", self.onGone);
+      },
+      cancel() { self.cleanup(); }
+    });
+    await this.tx.startNotifications();
+    await this.pair();
+
+    const noResp = typeof this.rx.writeValueWithoutResponse === "function";
+    this.writable = new WritableStream({
+      async write(chunk) {
+        for (let i = 0; i < chunk.length; i += BLE_CHUNK) {
+          const part = chunk.slice(i, i + BLE_CHUNK);
+          if (noResp) await self.rx.writeValueWithoutResponse(part);
+          else await self.rx.writeValue(part);
+        }
+      }
+    });
+  }
+
+  // Both devices let in only a paired phone. This write needs it, so for a new phone the system asks for the code
+  // (LukeTX shows it on the OLED, LukeFlyRX has a fixed one); a known phone (and firmware without pairing) answers at once.
+  async pair() {
+    const tx = devMode === "tx";
+    const where = tx ? "kod z ekranu nadajnika" : "kod odbiornika (w nadajniku: Menu › Radio › RX › BT code)";
+    const hint = setTimeout(() => {
+      $("devinfo").textContent = `Nowy telefon: wpisz w okienku parowania ${where}`;
+      log("Bluetooth: parowanie, wpisz w telefonie " + where);
+    }, 1500);
+    const end = Date.now() + 90000;
+    try {
+      for (;;) {
+        try {
+          const nl = new Uint8Array([10]); // empty console line
+          if (typeof this.rx.writeValueWithResponse === "function") await this.rx.writeValueWithResponse(nl);
+          else await this.rx.writeValue(nl);
+          return;
+        } catch (e) {
+          if (!this.device.gatt.connected || Date.now() > end)
+            throw new Error("parowanie nie powiodło się (" + e.message + ")"); // the steps: pairHelpSetUi()
+          await new Promise((r) => setTimeout(r, 1000));
+        }
+      }
+    } finally { clearTimeout(hint); }
+  }
+
+  cleanup() {
+    if (this.tx && this.onNotify) this.tx.removeEventListener("characteristicvaluechanged", this.onNotify);
+    if (this.onGone) this.device.removeEventListener("gattserverdisconnected", this.onGone);
+    this.onNotify = this.onGone = null;
+  }
+
+  async close() {
+    this.cleanup();
+    if (this.tx && this.device.gatt.connected) await withTimeout(this.tx.stopNotifications(), 500);
+    try { this.device.gatt.disconnect(); } catch (e) {} // also stops a connect() still in progress
+    this.readable = this.writable = null;
+  }
+}
+</script>
+<script>
+// LukeRC config page: serial port inside the LukeRC Android app (its project is not in this repository).
+// The app shows this page in a WebView and talks to the ESP over USB natively
+// (usb_serial plugin, which detaches Android's own CDC driver; Chrome cannot).
+// Bridge: page -> app: FlexApp.postMessage(JSON {op: "open"|"write"|"close", b64})
+//         app -> page: window.flexAppEvent({ev: "open"|"data"|"close"|"error", ...})
+// Mimics the parts of SerialPort that serial.js uses: open(), readable, writable, close(), getInfo().
+"use strict";
+
+const IN_APP = typeof window.FlexApp !== "undefined";
+
+const appBridge = { pending: null, port: null };
+
+window.flexAppEvent = (e) => {
+  const p = appBridge.port;
+  if (e.ev === "open" && appBridge.pending) {
+    const { resolve, reject } = appBridge.pending;
+    appBridge.pending = null;
+    if (e.ok) { if (p) p.name = e.name || "USB"; resolve(); }
+    else reject(new Error(e.msg || "nie udało się otworzyć USB"));
+  } else if (e.ev === "data" && p && p.ctrl) {
+    const bin = atob(e.b64);
+    const u = new Uint8Array(bin.length);
+    for (let i = 0; i < bin.length; i++) u[i] = bin.charCodeAt(i);
+    p.ctrl.enqueue(u);
+  } else if (e.ev === "close" && p && p.ctrl) {
+    try { p.ctrl.error(new Error(e.msg || "USB odłączone")); } catch (x) {}
+    p.ctrl = null;
+  } else if (e.ev === "log") {
+    log("aplikacja: " + e.msg);
+  }
+};
+
+function b64(u8) {
+  let s = "";
+  for (let i = 0; i < u8.length; i++) s += String.fromCharCode(u8[i]);
+  return btoa(s);
+}
+
+class AppSerialPort {
+  constructor() { this.ctrl = null; this.readable = null; this.writable = null; this.name = "USB"; }
+
+  static async request() { return new AppSerialPort(); }
+
+  getInfo() { return { app: this.name }; }
+
+  describe() { return this.name + " (USB w aplikacji)"; }
+
+  async open({ baudRate = 115200 } = {}) {
+    appBridge.port = this;
+    await new Promise((resolve, reject) => {
+      appBridge.pending = { resolve, reject };
+      FlexApp.postMessage(JSON.stringify({ op: "open", baud: baudRate }));
+    });
+    const self = this;
+    this.readable = new ReadableStream({
+      start(ctrl) { self.ctrl = ctrl; },
+      cancel() { self.ctrl = null; }
+    });
+    this.writable = new WritableStream({
+      write(chunk) { FlexApp.postMessage(JSON.stringify({ op: "write", b64: b64(chunk) })); }
+    });
+  }
+
+  async close() {
+    try { FlexApp.postMessage(JSON.stringify({ op: "close" })); } catch (e) {}
+    if (this.ctrl) { try { this.ctrl.close(); } catch (e) {} }
+    this.ctrl = null;
+    this.readable = this.writable = null;
+    if (appBridge.port === this) appBridge.port = null;
+  }
+}
+</script>
+<script>
+// LukeRC config page: Web Serial: connect, disconnect, read lines, send.
+"use strict";
+
+// ---------- serial ----------
+async function send(cmd) {
+  if (!writer || otaBusy) return; // firmware update: the link carries only the new firmware
+  try { await writer.write(new TextEncoder().encode(cmd + "\n")); }
+  catch (e) { log("! błąd zapisu: " + e.message, "bad"); }
+  if (!/^(json|stream|t |s |p |vj |joy |key |enc |oled |emu )/.test(cmd)) log("→ " + cmd, "tx");
+}
+
+// Stick positions (every 50 ms): only the newest one counts. While the last one is still being written (slow
+// Bluetooth) the next is skipped, so the model never plays back a queue of old positions.
+let stickBusy = false;
+async function sendStick(cmd) {
+  if (stickBusy) return;
+  stickBusy = true;
+  try { await send(cmd); } finally { stickBusy = false; }
+}
+
+// all = true: no USB filter, lists every serial port the browser can see (phone diagnostics)
+async function connect(all) {
+  let p;
+  try {
+    p = await navigator.serial.requestPort(all ? {} : { filters: [{ usbVendorId: 0x303a }] });
+  } catch (e) {
+    log("! wybór portu: " + e.name + (e.message ? " – " + e.message : ""), "bad");
+    await logSerialDiag();
+    return;
+  }
+  log("port: " + JSON.stringify(p.getInfo ? p.getInfo() : {}));
+  await startSession(p);
+}
+
+// WebUSB path (Chrome on Android): same session, port = UsbSerialPort (usb-serial.js)
+async function connectUsb(all) {
+  let p;
+  try {
+    p = await UsbSerialPort.request(all);
+  } catch (e) {
+    log("! wybór urządzenia USB: " + e.name + (e.message ? " – " + e.message : ""), "bad");
+    return;
+  }
+  if (await startSession(p)) log("USB: " + p.describe());
+}
+
+// Bluetooth LE path: same session, port = BleSerialPort (ble-serial.js)
+async function connectBle(all) {
+  let p;
+  try {
+    p = await BleSerialPort.request(all);
+  } catch (e) {
+    log("! wybór urządzenia Bluetooth: " + e.name + (e.message ? " – " + e.message : ""), "bad");
+    if (e.name === "NotFoundError") log("  sprawdź: Bluetooth i lokalizacja włączone w telefonie, Chrome ma zgodę na „Urządzenia w pobliżu” i lokalizację (Ustawienia Androida → Aplikacje → Chrome → Uprawnienia), " + (devMode === "tx" ? "nadajnik włączony, a jego łącze z odbiornikiem wyłączone" : "odbiornik zasilony") + "; spróbuj też „Bluetooth: pokaż wszystkie” w zakładce Log");
+    return;
+  }
+  log("Bluetooth: łączę z " + p.describe() + "…");
+  await startSession(p);
+}
+
+// Inside the Android app: native USB through the app bridge (app-serial.js)
+async function connectApp() {
+  const p = await AppSerialPort.request();
+  log("USB w aplikacji: łączę…");
+  if (await startSession(p)) log("USB: " + p.describe());
+}
+
+// The last device of the chosen mode, without the chooser (the transmitter and the receiver are kept apart)
+async function connectBleAgain() {
+  const dev = lastBle[devMode];
+  if (!dev) return connectBle(false);
+  const p = new BleSerialPort(dev);
+  log("Bluetooth: łączę ponownie z " + p.describe() + "…");
+  await startSession(p);
+}
+
+// Opens p and makes it the current port. `port` is set only after a successful open, and an attempt that
+// was cancelled or replaced never touches the current session. Returns true when connected.
+async function startSession(p) {
+  if (closing) await closing;
+  if (attempt) cancelAttempt();
+  attempt = p; notice = pairHelp = "";
+  setUi();
+  try { await p.open({ baudRate: 115200 }); }
+  catch (e) {
+    if (attempt !== p) return false; // cancelled: already cleaned up
+    attempt = null;
+    log("! nie mogę otworzyć portu: " + e.message, "bad");
+    notice = /parowanie/.test(e.message) ? e.message : "nie udało się połączyć, spróbuj jeszcze raz (szczegóły w Logu)";
+    if (p instanceof BleSerialPort && devMode === "tx" && !/parowanie/.test(e.message))
+      notice = "nadajnik nie odpowiada: przy włączonym łączu z odbiornikiem Bluetooth nie działa: wyłącz łącze albo użyj kabla";
+    if (/parowanie/.test(e.message)) pairHelp = "failed";
+    await withTimeout(p.close(), 2000);
+    setUi();
+    return false;
+  }
+  if (attempt !== p) { // opened after it was cancelled
+    const now = port || attempt;
+    if (!(now && p.device && now.device === p.device)) await withTimeout(p.close(), 2000);
+    return false;
+  }
+  attempt = null;
+  port = p; info = null; lastStatus = null; lastRxMs = 0;
+  // ESP32-S3/C3 USB Serial/JTAG resets the chip when RTS is high while DTR is low, and Windows
+  // drops both lines on close: with RTS left high, every close (and the next open) restarted the
+  // transmitter. Keep RTS low for the whole session (tested on RUMPC53 2026-12-29).
+  await usbSafeSignals();
+  writer = port.writable.getWriter();
+  stickBusy = false;
+  lastPortBle = port instanceof BleSerialPort;
+  connected = true;
+  setUi();
+  readLoop();
+  await send("stream off");
+  await send("info");
+  if (devMode !== "tx") { await send("i2c"); await send("nrf"); } // receiver-only commands
+  await send("stream on");
+  askAgain(p);
+  return connected && port === p;
+}
+
+function cancelAttempt() {
+  const p = attempt;
+  if (!p) return;
+  attempt = null;
+  withTimeout(p.close(), 2000);
+  log("łączenie przerwane");
+  setUi();
+}
+
+// A lost "info" or "stream on" would leave the page connected but empty: ask until both answers are here.
+async function askAgain(p) {
+  for (let i = 0; i < 5; i++) {
+    await new Promise((r) => setTimeout(r, 1500));
+    if (!connected || port !== p || (info && (lastStatus || !devMatches()))) return;
+    if (!info) await send("info");
+    await send("stream on");
+  }
+  if (!connected || port !== p || info) return;
+  // LukeTX up to build c8d4992 could still be found after its Bluetooth was switched off, but never answered
+  notice = devMode === "tx" ? "nadajnik nie odpowiada. Przy włączonym łączu z odbiornikiem Bluetooth nie działa: wyłącz łącze albo użyj kabla" : "odbiornik nie odpowiada. Gdy jest uzbrojony, Bluetooth w nim nie działa: rozbrój albo użyj kabla";
+  log("! " + notice, "bad");
+  await disconnect();
+}
+
+// Waits for a promise at most ms; errors and a hung Bluetooth write don't stop the caller.
+function withTimeout(promise, ms) {
+  return Promise.race([Promise.resolve(promise).catch(() => {}), new Promise((r) => setTimeout(r, ms))]);
+}
+
+async function usbSafeSignals() {
+  if (!port || typeof port.setSignals !== "function") return; // Bluetooth / app: no control lines
+  try { await port.setSignals({ dataTerminalReady: true, requestToSend: false }); }
+  catch (e) { log("! linie USB (DTR/RTS): " + e.message, "bad"); }
+}
+
+// lost = true: the device is already gone, only clean up (nothing can be sent)
+function disconnect(lost) {
+  if (!closing && port) closing = closeSession(lost).finally(() => { closing = null; setUi(); });
+  return closing || Promise.resolve();
+}
+
+async function closeSession(lost) {
+  if (lost) connected = false;
+  stopThrottleKeepalive();
+  padDisarm(); txJoyStop(); // while still connected: they tell the device to let go of the sticks
+  connected = false;
+  setUi();
+  if (!lost) {
+    await withTimeout(sayGoodbye(), 1500);
+    if (reader) await withTimeout(reader.cancel(), 500);
+    await withTimeout(usbSafeSignals(), 500); // close from DTR=1/RTS=0: no reset
+  }
+  const p = port, w = writer;
+  port = writer = reader = null; info = null;
+  try { w.releaseLock(); } catch (e) {}
+  await withTimeout(p.close(), 2000);
+}
+
+async function sayGoodbye() {
+  if (isTx()) { await send("oled off"); await send("emu off"); }
+  await send(isTx() ? "release" : "c");
+  await send("stream off");
+  // Bluetooth: the ESP ends the link itself and goes back to advertising at once
+  if (lastPortBle) { await send("ble drop"); await new Promise((r) => setTimeout(r, 300)); }
+}
+
+async function readLoop() {
+  const own = port; // this session's port
+  const decoder = new TextDecoder();
+  let buf = "";
+  while (port === own && own.readable && connected) {
+    reader = own.readable.getReader();
+    try {
+      for (;;) {
+        const { value, done } = await reader.read();
+        if (done) break;
+        buf += decoder.decode(value, { stream: true });
+        let i;
+        while ((i = buf.indexOf("\n")) >= 0) {
+          const line = buf.slice(0, i).replace(/\r$/, "");
+          buf = buf.slice(i + 1);
+          handleLine(line);
+        }
+      }
+    } catch (e) {
+      if (!closing) log("! połączenie przerwane: " + e.message, "bad"); // after "Rozłącz" the ESP ends the link: normal
+      break;
+    } finally {
+      try { reader.releaseLock(); } catch (e) {}
+    }
+  }
+  if (connected && port === own) {
+    notice = "połączenie zerwane" + (isTx() && lastPortBle ? ". Nadajnik wyłącza Bluetooth, gdy włączasz łącze z odbiornikiem"
+      : info && lastPortBle ? ". Odbiornik wyłącza Bluetooth, gdy jest uzbrojony" : "");
+    await disconnect(true);
+  }
+}
+
+// Browser version and ports already granted to this page, for troubleshooting.
+async function logSerialDiag() {
+  log("przeglądarka: " + navigator.userAgent);
+  log("WebUSB: " + ("usb" in navigator ? "jest" : "brak") + ", Web Bluetooth: " + ("bluetooth" in navigator ? "jest" : "brak"));
+  if (!("serial" in navigator)) { log("Web Serial: brak", "bad"); return; }
+  try {
+    const ports = await navigator.serial.getPorts();
+    log("porty z dostępem: " + (ports.length ? ports.map((p) => JSON.stringify(p.getInfo ? p.getInfo() : {})).join(", ") : "brak"));
+  } catch (e) { log("! getPorts: " + e.message, "bad"); }
+}
+</script>
+<script>
+// LukeRC config page: Incoming lines: JSON (t=info/st/cal/gcal) and text for the log.
+"use strict";
+
+// One damaged line (Bluetooth can lose a piece of an OLED frame) must not end the connection.
+function handleLine(line) {
+  try { readLine(line); }
+  catch (e) { log("! nie udało się odczytać linii z urządzenia: " + e.message, "bad"); }
+}
+
+function readLine(line) {
+  if (line.startsWith("{")) {
+    let msg;
+    try { msg = JSON.parse(line); }
+    catch (e) { if ($("showJson").checked) log("! uszkodzona linia JSON: " + line, "bad"); return; }
+    lastRxMs = Date.now();
+    if ($("showJson").checked) log(line, "js");
+    else if (msg.t === "dbg") log(line, "js"); // answer to a typed "dbg": always shown
+    if (msg.t === "info") { info = msg; handleInfo(); }
+    else if (!info) return; // which device it is comes first (askAgain() repeats the question)
+    else if (!devMatches()) return; // other device than the chosen mode: banner is shown, data ignored
+    else if (msg.t === "st" && isTx()) { lastStatus = msg; renderTx(msg); }
+    else if (msg.t === "ota") { otaMessage(msg); }
+    else if (msg.t === "fb") { txFrame(msg); }
+    else if (msg.t === "restart" && isTx()) { reconnectAfterRestart(); }
+    else if (msg.t === "st") { lastStatus = msg; render(); }
+    else if (msg.t === "cal") { calApply(msg.cal, msg.saved); updateServoRanges(); renderCal(); }
+    else if (msg.t === "btcode") { rxCodeAnswer(msg); }
+    else if (msg.t === "btforget") { if (forgetDone) forgetDone(!!msg.ok); }
+    else if (msg.t === "gcal") { gcalResult(msg); }
+    return;
+  }
+  if (line.includes('{"t":"')) { if ($("showJson").checked) log(line, "js"); return; } // JSON glued to text (lost bytes)
+  if (line.startsWith("> json") || line.startsWith("> t ") || line.startsWith("> stream") ||
+      line.startsWith("> s ") || line.startsWith("> p ") || line.startsWith("> vj ") ||
+      /^  (gaz \d+ % \(|serwo \d \([^,]*\): (-?\d+ % -> )?\d+ us$)/.test(line)) return; // page traffic, keep the log readable
+  log(line);
+}
+
+// Device of the connection vs the mode chosen at the top ("Nadajnik" / "Odbiornik").
+function infoDevMode() { return info && info.dev === "luke_tx" ? "tx" : "rx"; }
+function devMatches() { return !info || infoDevMode() === devMode; }
+
+function handleInfo() {
+  if (port instanceof BleSerialPort) lastBle[infoDevMode()] = port.device;
+  otaSeenFrame(infoDevMode(), info.frame || 0);
+  if (!devMatches()) {
+    const isTxDev = infoDevMode() === "tx";
+    $("devWarnTxt").textContent = isTxDev
+      ? "Podłączony jest NADAJNIK, a strona jest w trybie Odbiornik."
+      : "Podłączony jest ODBIORNIK, a strona jest w trybie Nadajnik.";
+    $("devWarnBtn").textContent = isTxDev ? "Przełącz na Nadajnik" : "Przełącz na Odbiornik";
+    $("devWarn").classList.remove("hidden");
+    setUi();
+    return;
+  }
+  $("devWarn").classList.add("hidden");
+  if (isTx()) { setUi(); txActivate(); }
+  else { calApply(info.cal, info.saved); buildServos(); buildCal(); setUi(); }
+  otaAfterConnect();
+}
+</script>
+<script>
+// LukeRC config page: Button states, status tiles, link age.
+"use strict";
+
+// ---------- UI ----------
+function setUi() {
+  $("tabPadBtn").classList.toggle("hidden", !padTabAvailable());
+  if (!connected) $("devWarn").classList.add("hidden");
+  document.querySelectorAll("#devSel button").forEach((b) => b.disabled = (connected || !!closing || otaRunning) && b.dataset.dev !== devMode);
+  padSetState(); txSetUi(); otaSetUi(); rxCodeSetUi(); pairHelpSetUi();
+  const busy = connected || !!attempt || !!closing; // only the one button that ends it is shown
+  // Android lists no ESP under Web Serial: with Bluetooth available these two buttons lead nowhere
+  const noSerial = PREFER_BLE && "bluetooth" in navigator;
+  $("btnConnect").textContent = connected ? "Rozłącz" : closing ? "Rozłączam…" : attempt ? "Anuluj" : "Połącz";
+  $("btnConnect").className = busy || PREFER_BLE ? "" : "primary";
+  $("btnConnect").classList.toggle("hidden", !busy && noSerial);
+  $("btnConnect").disabled = !!closing || (!busy && !("serial" in navigator));
+  $("btnConnectAll").classList.toggle("hidden", busy || noSerial);
+  const again = lastBle[devMode];
+  $("btnBle").className = (PREFER_BLE && !again ? "primary" : "") + (busy ? " hidden" : "");
+  $("btnBleRe").classList.toggle("hidden", busy || !again);
+  $("btnBleRe").textContent = "Połącz ponownie z " + (devMode === "tx" ? "nadajnikiem" : "odbiornikiem");
+  $("btnBleOff").disabled = !connected;
+  $("btnBle").disabled = !("bluetooth" in navigator);
+  $("btnBleAll").disabled = busy || !("bluetooth" in navigator);
+  $("btnUsb").disabled = busy || !("usb" in navigator);
+  if (IN_APP) { // the app WebView has no Web Serial / Web Bluetooth: only the native USB button
+    $("btnApp").classList.toggle("hidden", busy);
+    ["btnBle", "btnConnectAll"].forEach((id) => $(id).classList.add("hidden"));
+    $("btnConnect").classList.toggle("hidden", !busy);
+  }
+  ["btnStop", "btnCenter", "btnAlt0", "btnGcal", "modeEsc", "modeDc", "thrArm", "btnSend"].forEach((id) => $(id).disabled = !connected);
+  if (rfSteers(lastStatus)) $("btnStop").disabled = true;
+  if (!connected) $("thrArm").checked = false; // like calArm: every connection starts locked
+  $("thrSlider").disabled = !connected || !$("thrArm").checked;
+  $("tLinkS").textContent = (!connected ? "" : (typeof BleSerialPort !== "undefined" && port instanceof BleSerialPort) ? "Bluetooth · " : "USB · ") + "ostatnie dane";
+  $("btnUsbReset").disabled = !(connected && port instanceof UsbSerialPort);
+  if (!connected) $("calArm").checked = false; // calibration always starts locked
+  $("calArm").disabled = !connected || !cal;
+  const calOk = connected && !!cal && $("calArm").checked;
+  ["calReset", "calSave", "calRaw", "calRawNum", "calSetMin", "calSetCtr", "calSetMax", "calRev", "calLog", "calSweep", "calCenter"]
+    .forEach((id) => $(id).disabled = !calOk);
+  document.querySelectorAll("#calCard button.sm").forEach((b) => b.disabled = !calOk);
+  if (connected && info && !cal) { $("calPick").innerHTML = '<span class="note">Firmware bez kalibracji (potrzebne fw 0.4+).</span>'; }
+  $("devinfo").textContent = connected
+    ? (info ? `${{ luke_tx: "LukeTX", luke_fly_rx: "LukeFlyRX" }[info.dev] || info.dev} ${info.fw} · ${info.board}` : "jeszcze nie połączono, czekam na odpowiedź…")
+    : closing ? "rozłączam…" : attempt ? `łączę z ${attempt.device && attempt.device.name || "ESP"}…` : notice || "nie połączono";
+  if (!connected) { lastStatus = null; render(); }
+}
+
+// The transmitter steers over nRF24: the receiver refuses STOP and every move from the page.
+function rfSteers(st) { return !!(st && st.rf && st.rf.link && st.rf.src === "nrf"); }
+
+// "bat": 0 = nothing connected. "batSim" (newer firmware): voltage made up by "bat sim <mV>".
+function batText(mv) { return mv > 0 ? num(mv / 1000, 2) + " V" : "–"; }
+
+function renderBattery(st) {
+  const sim = !!(st && st.batSim);
+  [["tBat", "tBatS", "z dzielnika"], ["ptBat", "ptBatS", "odbiornik"]].forEach(([v, s, normal]) => {
+    $(v).textContent = st ? batText(st.bat) : "–";
+    $(s).innerHTML = sim ? '<span class="badge sim">UDAWANA</span>' : st && !st.bat ? "brak baterii" : normal;
+  });
+  $("batSimRow").classList.toggle("hidden", !(st && "batSim" in st));
+  $("batSim").checked = sim;
+}
+function batSimSend() {
+  const el = $("batSimMv"), mv = Math.max(3000, Math.min(17000, parseInt(el.value, 10) || 7800));
+  el.value = mv;
+  send($("batSim").checked ? "bat sim " + mv : "bat sim off");
+}
+$("batSim").onchange = batSimSend;
+$("batSimMv").onchange = () => { if ($("batSim").checked) batSimSend(); };
+
+function render() {
+  const st = lastStatus;
+  renderTrim(st);
+  if (!st) {
+    renderBattery(null);
+    ["tBat", "tThr", "tNrf", "tI2cN", "tAge", ...SENSOR_TILES].forEach((id) => { $(id).textContent = "–"; $(id).className = "v"; });
+    $("tMode").textContent = "tryb –"; $("tI2c").textContent = "MPU · BMP (I2C)"; $("tNrfS").textContent = "nRF24";
+    document.body.classList.remove("rflink"); $("rfBanner").classList.add("hidden");
+    return;
+  }
+  if ("imu" in st || "baro" in st) renderSensors(st);
+  renderBattery(st);
+  $("tThr").textContent = st.thr + " %";
+  $("tThr").className = "v" + (st.thr > 0 ? " warn" : "");
+  $("tMode").textContent = "tryb " + st.mode.toUpperCase();
+  const rf = st.rf, link = !!(rf && rf.link);
+  $("tNrf").textContent = link ? rf.rate + " Hz" : st.nrf ? "OK" : "brak";
+  $("tNrf").className = "v " + (link ? "ok" : st.nrf ? "ok" : "bad");
+  $("tNrfS").textContent = (link && rf.src === "pad" ? "wirtualny pad" : "nRF24") +
+    (link ? ` · LV ${rf.ch[1]} · RH ${rf.ch[2]}` : st.nrf ? (rf && rf.fs ? ` · failsafe ×${rf.fs}` : " · czeka na nadajnik") : "");
+  if (link && !document.body.classList.contains("rflink")) {
+    // transmitter took over: drop local throttle and arming, the receiver refuses them anyway
+    thrTarget = 0; $("thrSlider").value = 0; $("thrVal").textContent = "0 %"; stopThrottleKeepalive();
+    $("thrArm").checked = false; $("calArm").checked = false; setUi();
+  }
+  document.body.classList.toggle("rflink", link);
+  $("rfBanner").classList.toggle("hidden", !link);
+  $("btnStop").disabled = !connected || rfSteers(st);
+  if (link) $("rfBanner").textContent = rf.src === "pad"
+    ? "Steruje wirtualny pad: serwa i gaz z drążków na ekranie, komendy ruchu z pozostałych kart są zablokowane."
+    : "Steruje nadajnik (nRF24): serwa i gaz z drążków, komendy ruchu ze strony i STOP są zablokowane. Gaz wyłączysz na nadajniku: rozbrojenie LB+RB 1,2 s albo F1 lub enkoder przytrzymane 2 s. Brak ramek: po 0,2 s serwa na środek, po 0,5 s gaz 0.";
+  // Tiles: title = what it does, chip name below. Sensors: OK when both the IMU and the barometer answer
+  const hasImu = st.i2c.some((d) => /^MPU/.test(d.n)), hasBaro = st.i2c.some((d) => /^BM/.test(d.n));
+  const nI2c = (hasImu ? 1 : 0) + (hasBaro ? 1 : 0);
+  $("tI2cN").textContent = nI2c === 2 ? "OK" : nI2c === 1 ? "1/2" : "brak";
+  $("tI2cN").className = "v " + (nI2c === 2 ? "ok" : nI2c === 1 ? "warn" : "bad");
+  $("tI2c").textContent = st.i2c.length ? st.i2c.map((d) => d.n).join(" · ") + " (I2C)" : "MPU · BMP (I2C)";
+  renderDc(st);
+  renderPad(st);
+  if (st.thr === 0 && thrTarget > 0 && document.activeElement !== $("thrSlider")) {
+    // receiver zeroed the throttle itself (timeout or STOP)
+    thrTarget = 0; $("thrSlider").value = 0; $("thrVal").textContent = "0 %"; stopThrottleKeepalive();
+  }
+  $("modeEsc").classList.toggle("on", st.mode === "esc");
+  $("modeDc").classList.toggle("on", st.mode === "dc");
+  if (info && info.servos) st.servo.forEach((_, i) => { if ($("sv" + i)) renderServo(i, st); });
+}
+
+setInterval(() => {
+  if (!connected || !lastRxMs) return;
+  const age = (Date.now() - lastRxMs) / 1000;
+  $("tAge").textContent = age < 1 ? "na żywo" : num(age, 1) + " s";
+  $("tAge").className = "v " + (age < 1 ? "ok" : age < 3 ? "warn" : "bad");
+}, 250);
+</script>
+<script>
+// LukeRC config page: Servo rows and servo calibration card.
+"use strict";
+
+// Display names with Polish letters (firmware sends ASCII)
+const SERVO_PL = { "lotka L": "Lotka L", "lotka P": "Lotka P", "wysokosc": "Wysokość", "kierunek": "Kierunek" };
+function servoLabel(n) { return SERVO_PL[n] || n; }
+
+// Servo arm angle from the calibrated centre. Same sign as the trims and sticks, also for a reversed servo.
+function usToDeg(i, us) { const c = calOf(i); return (c.rev ? c.ctr - us : us - c.ctr) * US_TO_DEG; }
+function degToUs(i, d) { const c = calOf(i); return Math.round(c.ctr + (c.rev ? -d : d) / US_TO_DEG); }
+function servoRange(i) {
+  const c = calOf(i), sl = $("sv" + i), a = usToDeg(i, c.min), b = usToDeg(i, c.max);
+  sl.min = Math.min(a, b); sl.max = Math.max(a, b);
+}
+const SERVO_TRIM = [2, 2, 3, 0]; // servo -> index in rf.trim (LH LV RH RV)
+
+function renderServo(i, st) {
+  const us = st.servo[i], rf = st.rf, t = rf && rf.trimDeg ? rf.trim[SERVO_TRIM[i]] : 0;
+  $("svdeg" + i).textContent = degText(usToDeg(i, us));
+  $("svus" + i).textContent = `GP${info.servos[i].pin} · ${us} µs` + (t ? ` · trym ${degText(t)}` : "");
+  const sl = $("sv" + i);
+  if (document.activeElement !== sl && !(i in pendingServo)) sl.value = usToDeg(i, us);
+  $("sw" + i).checked = !!st.sweep[i];
+}
+
+function buildServos() {
+  const box = $("servos");
+  box.innerHTML = "";
+  if (!info) return;
+  info.servos.forEach((s, i) => {
+    const row = document.createElement("div");
+    row.className = "servo";
+    row.innerHTML = `
+      <div class="name"><span class="pin" id="svus${i}"></span></div>
+      <div class="us" id="svdeg${i}">–</div>
+      <label class="sw"><input type="checkbox" id="sw${i}"> ruch testowy</label>
+      <input type="range" step="0.5" id="sv${i}">`;
+    // data from the device: never as HTML
+    row.querySelector(".name").prepend(servoLabel(s.n));
+    row.querySelector(".pin").textContent = `GP${s.pin}`;
+    row.querySelector(".pin").title = `w konsoli: s ${i} <µs>`;
+    box.appendChild(row);
+    const sl = $("sv" + i);
+    servoRange(i); sl.value = 0;
+    $("sv" + i).oninput = (e) => queueServo(i, degToUs(i, +e.target.value));
+    $("sw" + i).onchange = (e) => e.target.checked ? send("sweep " + i) : send(`s ${i} ${degToUs(i, +$("sv" + i).value)}`);
+  });
+}
+
+// ---------- servo calibration ----------
+
+function calOf(i) { return (cal && cal[i]) || { min: 1000, ctr: 1500, max: 2000, rev: 0 }; }
+function calApply(c, saved) { if (Array.isArray(c)) { cal = c; calSaved = saved !== false; } else { cal = null; } }
+
+function updateServoRanges() {
+  if (!info) return;
+  info.servos.forEach((_, i) => {
+    if ($("sv" + i)) servoRange(i);
+  });
+}
+
+function buildCal() {
+  const box = $("calPick");
+  box.innerHTML = "";
+  if (!info || !cal) return;
+  info.servos.forEach((s, i) => {
+    const b = document.createElement("button");
+    b.textContent = servoLabel(s.n);
+    b.title = `serwo ${i}, GP${s.pin}`;
+    b.onclick = () => { calSel = i; calLoadRaw(); renderCal(); };
+    box.appendChild(b);
+  });
+  if (info.hardMin) { $("calRaw").min = $("calRawNum").min = info.hardMin; }
+  if (info.hardMax) { $("calRaw").max = $("calRawNum").max = info.hardMax; }
+  calLoadRaw();
+  renderCal();
+}
+
+function calLoadRaw() {
+  // start the raw slider where the servo is now (or at its centre)
+  const us = lastStatus ? lastStatus.servo[calSel] : calOf(calSel).ctr;
+  $("calRaw").value = $("calRawNum").value = us;
+  $("calLog").value = 0; $("calLogVal").textContent = "0 %";
+}
+
+function deg(us) { return "~" + Math.round(us * US_TO_DEG) + "°"; }
+
+function renderCal() {
+  if (!cal) return;
+  $("calPick").querySelectorAll("button").forEach((b, i) => b.classList.toggle("on", i === calSel));
+  const c = calOf(calSel);
+  $("cMin").textContent = c.min; $("cCtr").textContent = c.ctr; $("cMax").textContent = c.max;
+  $("cMinS").textContent = `µs · ${deg(c.ctr - c.min)} od środka`;
+  $("cMaxS").textContent = `µs · ${deg(c.max - c.ctr)} od środka`;
+  $("cRange").textContent = (c.max - c.min) + " µs";
+  $("cRangeS").textContent = deg(c.max - c.min) + " całość";
+  $("calRev").checked = !!c.rev;
+  $("calDirty").classList.toggle("hidden", calSaved);
+}
+
+function calErr(text) {
+  $("calErr").textContent = text || "";
+  $("calErr").classList.toggle("hidden", !text);
+}
+
+function calSend(c) {
+  const hmin = info.hardMin || 500, hmax = info.hardMax || 2500;
+  if (!(hmin <= c.min && c.min < c.ctr && c.ctr < c.max && c.max <= hmax)) {
+    calErr(`Nieprawidłowo: musi być ${hmin} ≤ MIN (${c.min}) < ŚRODEK (${c.ctr}) < MAX (${c.max}) ≤ ${hmax}. Nic nie wysłano.`);
+    return;
+  }
+  calErr("");
+  send(`cal ${calSel} ${c.min} ${c.ctr} ${c.max} ${c.rev ? 1 : 0}`);
+}
+
+let rawTimer = null, rawPending = null;
+function calRawSet(us) {
+  us = Math.max(+$("calRaw").min, Math.min(+$("calRaw").max, Math.round(us / 5) * 5));
+  $("calRaw").value = $("calRawNum").value = us;
+  rawPending = us;
+  if (rawTimer) return;
+  rawTimer = setTimeout(() => { rawTimer = null; if (rawPending !== null) { send(`s ${calSel} ${rawPending}`); rawPending = null; } }, 50);
+}
+$("calRaw").oninput = (e) => calRawSet(+e.target.value);
+$("calRawNum").onchange = (e) => calRawSet(+e.target.value);
+document.querySelectorAll("#calCard button.sm").forEach((b) => b.onclick = () => calRawSet(+$("calRaw").value + +b.dataset.step));
+$("calSetMin").onclick = () => calSend({ ...calOf(calSel), min: +$("calRaw").value });
+$("calSetCtr").onclick = () => calSend({ ...calOf(calSel), ctr: +$("calRaw").value });
+$("calSetMax").onclick = () => calSend({ ...calOf(calSel), max: +$("calRaw").value });
+$("calRev").onchange = (e) => calSend({ ...calOf(calSel), rev: e.target.checked ? 1 : 0 });
+$("calSave").onclick = () => send("calsave");
+$("calReset").onclick = () => {
+  if (confirm("Przywrócić domyślną kalibrację (1000 / 1500 / 2000 µs, bez odwrócenia) dla wszystkich serw? Zmiana trafi do pamięci dopiero po „Zapisz”.")) send("calreset");
+};
+
+let logTimer = null, logPending = null;
+$("calLog").oninput = (e) => {
+  const v = +e.target.value;
+  $("calLogVal").textContent = v + " %";
+  logPending = v;
+  if (logTimer) return;
+  logTimer = setTimeout(() => { logTimer = null; if (logPending !== null) { send(`p ${calSel} ${logPending}`); logPending = null; } }, 50);
+};
+$("calSweep").onclick = () => send("sweep " + calSel);
+$("calCenter").onclick = () => { $("calLog").value = 0; $("calLogVal").textContent = "0 %"; send(`p ${calSel} 0`); };
+
+function queueServo(i, us) {
+  pendingServo[i] = us;
+  $("sw" + i).checked = false;
+  if (servoTimer) return;
+  servoTimer = setTimeout(async () => {
+    servoTimer = null;
+    for (const k of Object.keys(pendingServo)) {
+      const us = pendingServo[k];
+      delete pendingServo[k]; // before the wait: a newer value set meanwhile must stay queued
+      await send(`s ${k} ${us}`);
+    }
+  }, 50);
+}
+</script>
+<script>
+// LukeRC config page: Sensors card: IMU, baro, altitude and gyro zeroing.
+"use strict";
+
+const SENSOR_TILES = ["tAcc", "tGyr", "tImuT", "tAlt", "tHpa", "tBaroT"];
+function fmt3(v, d) { return v.map((x) => num(x, d)).join(" / "); }
+function renderSensors(st) {
+  const imu = st && st.imu, baro = st && st.baro;
+  $("tAcc").textContent = imu ? fmt3([imu.ax, imu.ay, imu.az], 2) : "brak";
+  $("tGyr").textContent = imu ? fmt3([imu.gx, imu.gy, imu.gz], 1) : "brak";
+  $("tGyrS").textContent = "X / Y / Z" + (st && st.gyroBias ? st.gyroBias.some((b) => b) ? " · wyzerowany" : " · nie zerowano" : "");
+  $("tGyrS").title = st && st.gyroBias ? `poprawka ${fmt3(st.gyroBias, 2)} °/s` : "";
+  $("tImuT").textContent = imu ? num(imu.temp, 1) + " °C" : "brak";
+  if (imu) {
+    // tilt from gravity, valid only when the sensor is not accelerating
+    const roll = Math.atan2(imu.ay, imu.az) * 180 / Math.PI;
+    const pitch = Math.atan2(-imu.ax, Math.hypot(imu.ay, imu.az)) * 180 / Math.PI;
+    $("tAccS").textContent = `|a| ${num(Math.hypot(imu.ax, imu.ay, imu.az), 2)} g · przechył ${num(roll, 0)}° · pochylenie ${num(pitch, 0)}°`;
+  } else $("tAccS").textContent = "X / Y / Z";
+  $("tAlt").textContent = baro ? num(baro.alt, 2) + " m" : "brak";
+  $("tHpa").textContent = baro ? num(baro.hpa, 1) + " hPa" : "brak";
+  $("tBaroT").textContent = baro ? num(baro.temp, 1) + " °C" : "brak";
+  ["tAcc", "tGyr", "tImuT"].forEach((id) => $(id).className = "v" + (imu ? "" : " bad"));
+  ["tAlt", "tHpa", "tBaroT"].forEach((id) => $(id).className = "v" + (baro ? "" : " bad"));
+  if (st && st.i2c) {
+    const mpu = st.i2c.find((d) => /^MPU/.test(d.n));
+    $("tImuS").textContent = mpu ? mpu.n : "MPU";
+    const bmp = st.i2c.find((d) => /^BM/.test(d.n));
+    document.querySelectorAll(".baroN").forEach((el) => { el.textContent = bmp ? bmp.n : "BMP"; });
+  }
+}
+
+$("btnAlt0").onclick = () => send("alt0");
+$("btnGcal").onclick = () => { $("gcalMsg").textContent = "Mierzę… nie ruszaj płytki."; $("gcalMsg").className = "note"; send("gcal"); };
+function gcalResult(m) {
+  $("gcalMsg").textContent = (m.ok ? "✓ " : "✗ ") + m.msg + (m.ok ? ` · poprawka ${fmt3(m.bias, 2)} °/s` : "");
+  $("gcalMsg").className = m.ok ? "ok" : "bad";
+}
+</script>
+<script>
+// LukeRC config page: Throttle: ESC/DC mode, keepalive, STOP.
+"use strict";
+
+// ---------- throttle ----------
+function stopThrottleKeepalive() { if (thrKeepalive) { clearInterval(thrKeepalive); thrKeepalive = null; } }
+function thrStop() {
+  thrTarget = 0; $("thrSlider").value = 0; $("thrVal").textContent = "0 %";
+  stopThrottleKeepalive();
+  send("t 0");
+}
+$("thrArm").onchange = () => { if (!$("thrArm").checked) thrStop(); setUi(); if (lastStatus) renderDc(lastStatus); };
+$("thrSlider").oninput = (e) => {
+  thrTarget = +e.target.value;
+  $("thrVal").textContent = thrTarget + " %";
+  send("t " + thrTarget);
+  stopThrottleKeepalive();
+  if (thrTarget > 0) thrKeepalive = setInterval(() => connected && send("t " + thrTarget), 2000);
+};
+async function setMode(m) {
+  if (lastStatus && lastStatus.mode === m) return;
+  if (!confirm(`Przełączyć wyjście gazu na ${m.toUpperCase()}? Gaz zostanie wyzerowany.`)) return;
+  $("thrArm").checked = false; thrStop(); setUi();
+  await send("mode " + m);
+}
+$("modeEsc").onclick = () => setMode("esc");
+$("modeDc").onclick = () => setMode("dc");
+
+$("btnStop").onclick = () => {
+  padDisarm("STOP");
+  for (const k of Object.keys(pendingServo)) delete pendingServo[k]; // no servo move after STOP
+  $("thrArm").checked = false; thrStop(); send("c"); setUi();
+  if (info) info.servos.forEach((_, i) => { $("sv" + i).value = 0; $("sw" + i).checked = false; });
+};
+$("btnCenter").onclick = $("btnStop").onclick;
+</script>
+<script>
+// LukeRC config page: DC motor driver (HR8833) options in the throttle card.
+// Everything here needs "Pozwól na gaz", except "Hamuj" (stopping is always allowed).
+"use strict";
+
+function dcControlsEnabled() { return connected && $("thrArm").checked; }
+
+function renderDc(st) {
+  const dc = st && st.dc;
+  const isDc = st && st.mode === "dc";
+  $("dcBox").classList.toggle("hidden", !isDc || !dc); // fw < 0.8 sends no "dc"
+  if (!dc || !isDc) return;
+  const en = dcControlsEnabled();
+  const fq = st.dcFreq;
+  $("dcLive").textContent = `wypełnienie ${num(dc.duty, 1)} % · ${fq >= 1000 ? (fq / 1000) + " kHz" : fq + " Hz"}` +
+    (dc.out !== st.thr ? ` · rampa ${dc.out} → ${st.thr} %` : "") + (dc.brake ? " · HAMOWANIE" : "");
+  $("dcFreqPick").querySelectorAll("button").forEach((b) => { b.classList.toggle("on", +b.dataset.f === fq); b.disabled = !en; });
+  [["dcFreq", fq], ["dcMin", st.dcMin], ["dcRamp", dc.ramp]].forEach(([id, v]) => {
+    if (document.activeElement !== $(id)) $(id).value = v;
+    $(id).disabled = !en;
+  });
+  $("dcLin").classList.toggle("on", dc.curve === "lin"); $("dcExp").classList.toggle("on", dc.curve === "exp");
+  $("dcIa2").checked = dc.ia2;
+  $("dcIa2").disabled = !en;
+  $("dcIa2Box").classList.toggle("hidden", !dc.ia2);
+  $("dcFast").classList.toggle("on", dc.decay === "fast"); $("dcSlow").classList.toggle("on", dc.decay === "slow");
+  $("dcFwd").classList.toggle("on", dc.dir === "fwd"); $("dcRev").classList.toggle("on", dc.dir === "rev");
+  ["dcLin", "dcExp", "dcFast", "dcSlow"].forEach((id) => $(id).disabled = !en);
+  const atZero = st.thr === 0 && dc.out === 0;
+  ["dcFwd", "dcRev"].forEach((id) => $(id).disabled = !en || !atZero);
+  $("dcBrake").disabled = !connected;
+}
+
+function dcNum(id, cmd, min, max) {
+  $(id).onchange = (e) => {
+    const v = Math.max(min, Math.min(max, Math.round(+e.target.value)));
+    e.target.value = v;
+    send(cmd + " " + v);
+  };
+}
+dcNum("dcMin", "dcmin", 0, 90);
+dcNum("dcRamp", "dcramp", 0, 2000);
+$("dcFreq").onchange = (e) => {
+  const v = Math.max(500, Math.min(20000, Math.round(+e.target.value)));
+  e.target.value = v;
+  thrStop(); // the receiver zeroes the throttle when the frequency changes
+  send("dcfreq " + v);
+};
+$("dcFreqPick").querySelectorAll("button").forEach((b) => b.onclick = () => { thrStop(); send("dcfreq " + b.dataset.f); });
+$("dcLin").onclick = () => send("dccurve lin");
+$("dcExp").onclick = () => send("dccurve exp");
+$("dcIa2").onchange = (e) => {
+  const on = e.target.checked;
+  if (on && !confirm("Użyć GP10 jako IA2 sterownika DC? nRF24 przestanie działać (CE na tym pinie), gaz spadnie do 0. Odznaczenie przywraca nRF24.")) {
+    e.target.checked = false; return;
+  }
+  thrStop();
+  send("dcia2 " + (on ? "on" : "off"));
+};
+$("dcFast").onclick = () => send("dcdecay fast");
+$("dcSlow").onclick = () => send("dcdecay slow");
+$("dcFwd").onclick = () => send("dcdir fwd");
+$("dcRev").onclick = () => send("dcdir rev");
+$("dcBrake").onclick = () => { thrTarget = 0; $("thrSlider").value = 0; $("thrVal").textContent = "0 %"; stopThrottleKeepalive(); send("dcbrake"); };
+</script>
+<script>
+// LukeRC config page: virtual transmitter (tab "Wirtualny pad").
+// Two touch sticks (multi-touch), arming like the transmitter: hold 1 s, then nothing is sent
+// until both sticks are at centre. Frames "vj lx ly rx ry b" every 50 ms go through the same
+// receiver code as nRF frames (mapping, reverses, failsafe 0.5 s). nRF24 has priority in the receiver.
+"use strict";
+
+const PAD_PERIOD_MS = 50, PAD_ARM_HOLD_MS = 1000, PAD_CENTRE = 10;
+const padAxes = { lx: 0, ly: 0, rx: 0, ry: 0 };
+let padArmed = false, padWaitCentre = false, padTimer = null, padArmHold = null;
+const padBtn = { JL: false, JR: false };
+
+function padTabAvailable() { return connected && info && info.dev === "luke_fly_rx"; }
+
+function padSetState() {
+  const s = $("padState");
+  s.textContent = !padArmed ? "rozbrojony" : padWaitCentre ? "czeka na środek" : "UZBROJONY";
+  s.className = "badge planeOnly" + (padArmed ? (padWaitCentre ? " wait" : " armed") : "");
+  $("padArm").textContent = padArmed ? "Rozbrój" : "Uzbrój (przytrzymaj)";
+  $("padArm").disabled = !padTabAvailable();
+}
+
+function padDisarm(why) {
+  if (!padArmed) return;
+  padArmed = false; padWaitCentre = false;
+  clearInterval(padTimer); padTimer = null;
+  if (connected) send("vj off");
+  if (why) log("pad: rozbrojony (" + why + ")");
+  padSetState();
+}
+
+function padSend() {
+  if (isTx()) return; // transmitter: sticks go as "joy" (ui-tx.js)
+  if (!connected) { padDisarm("rozłączono"); return; }
+  if (padWaitCentre) {
+    if (Math.max(...Object.values(padAxes).map(Math.abs)) > PAD_CENTRE) return;
+    padWaitCentre = false; padSetState();
+  }
+  const b = (padBtn.JL ? 1 : 0) | (padBtn.JR ? 2 : 0);
+  sendStick(`vj ${padAxes.lx} ${padAxes.ly} ${padAxes.rx} ${padAxes.ry} ${b}`);
+}
+
+function padArm() {
+  if (!padTabAvailable()) return;
+  if (lastStatus && lastStatus.rf && lastStatus.rf.src === "nrf") { log("pad: steruje nadajnik nRF, pad nieaktywny", "bad"); return; }
+  padArmed = true; padWaitCentre = true;
+  padTimer = setInterval(padSend, PAD_PERIOD_MS);
+  padSetState();
+}
+
+// Hold to arm (like F2 on the transmitter), tap to disarm.
+$("padArm").addEventListener("pointerdown", (e) => {
+  e.preventDefault();
+  if (padArmed) { padDisarm("przycisk"); return; }
+  $("padArm").classList.add("held");
+  padArmHold = setTimeout(() => { $("padArm").classList.remove("held"); padArm(); }, PAD_ARM_HOLD_MS);
+});
+["pointerup", "pointerleave", "pointercancel"].forEach((ev) => $("padArm").addEventListener(ev, () => {
+  clearTimeout(padArmHold); $("padArm").classList.remove("held");
+}));
+
+// Stick buttons: pressed while held
+[["padJL", "JL"], ["padJR", "JR"]].forEach(([id, k]) => {
+  const el = $(id);
+  el.addEventListener("pointerdown", (e) => { e.preventDefault(); padBtn[k] = true; el.classList.add("held"); });
+  ["pointerup", "pointerleave", "pointercancel"].forEach((ev) => el.addEventListener(ev, () => { padBtn[k] = false; el.classList.remove("held"); }));
+});
+
+function padShowVals() {
+  const t = `LH ${padAxes.lx} · LV ${padAxes.ly} · RH ${padAxes.rx} · RV ${padAxes.ry}`;
+  $("padVals").textContent = t;
+  if ($("txVals")) $("txVals").textContent = t;
+}
+
+// One stick: pointer capture, own pointerId, springs back to centre on release.
+function padStick(padId, knobId, ax, ay) {
+  const pad = $(padId), knob = $(knobId);
+  let pid = null;
+  const place = (x, y) => { // -100..100
+    knob.style.left = (50 + x / 2.4) + "%"; knob.style.top = (50 - y / 2.4) + "%";
+    padAxes[ax] = x; padAxes[ay] = y; padShowVals();
+  };
+  const move = (e) => {
+    const r = pad.getBoundingClientRect();
+    const clamp = (v) => Math.max(-100, Math.min(100, Math.round(v)));
+    place(clamp(((e.clientX - r.left) / r.width * 2 - 1) * 120), clamp(-((e.clientY - r.top) / r.height * 2 - 1) * 120));
+  };
+  pad.addEventListener("pointerdown", (e) => {
+    if (pid !== null) return;
+    pid = e.pointerId; try { pad.setPointerCapture(pid); } catch (_) { /* synthetic pointer */ } pad.classList.add("on"); move(e); e.preventDefault();
+  });
+  pad.addEventListener("pointermove", (e) => { if (e.pointerId === pid) move(e); });
+  const up = (e) => { if (e.pointerId !== pid) return; pid = null; pad.classList.remove("on"); place(0, 0); };
+  pad.addEventListener("pointerup", up);
+  pad.addEventListener("pointercancel", up);
+}
+padStick("padL", "knobL", "lx", "ly");
+padStick("padR", "knobR", "rx", "ry");
+
+document.addEventListener("visibilitychange", () => { if (document.hidden) padDisarm("strona w tle"); });
+
+function renderPad(st) {
+  padSetState();
+  if (!st) { ["ptThr", "ptSrc", "ptAil", "ptEle", "ptBat"].forEach((id) => $(id).textContent = "–"); return; }
+  const rf = st.rf || {};
+  $("ptThr").textContent = st.thr + " %";
+  $("ptMode").textContent = "tryb " + st.mode.toUpperCase();
+  $("ptSrc").textContent = rf.src === "nrf" ? "nadajnik" : rf.src === "pad" ? "pad" : "brak";
+  $("ptSrc").className = "v" + (rf.src ? " ok" : "");
+  $("ptFs").textContent = rf.src ? rf.rate !== undefined && rf.src === "nrf" ? "nRF24 · " + rf.rate + " Hz" : "steruje" : "failsafe ×" + (rf.fs || 0);
+  $("ptAil").textContent = degText(usToDeg(0, st.servo[0])) + " / " + degText(usToDeg(1, st.servo[1]));
+  $("ptAilS").textContent = st.servo[0] + " / " + st.servo[1] + " µs";
+  $("ptEle").textContent = degText(usToDeg(2, st.servo[2])) + " / " + degText(usToDeg(3, st.servo[3]));
+  $("ptEleS").textContent = st.servo[2] + " / " + st.servo[3] + " µs";
+  if (rf.src === "nrf" && padArmed) padDisarm("przejął nadajnik nRF");
+}
+</script>
+<script>
+// LukeRC config page: trims in degrees. The receiver counts and stores them (rf.trim = [LH, LV, RH, RV]);
+// the transmitter only shows what the receiver reports.
+"use strict";
+
+const TRIM_AXES = [["LH", 0], ["RH", 2], ["RV", 3]]; // the throttle (LV) has none
+let trimMax = 20; // degrees; rf.trimMax, without it (older firmware) 20
+const trimSent = {}; // axis -> time of the last change: the field waits for the receiver to report it
+
+function renderTrim(st) {
+  const rf = st && st.rf, has = !!(rf && Array.isArray(rf.trim)), deg = has && rf.trimDeg === true; // older firmware sends %
+  trimMax = (deg && rf.trimMax) || 20;
+  $("trimRow").classList.toggle("hidden", !deg);
+  const locked = !deg || !!rf.link; // steered by the transmitter or the virtual pad: the receiver refuses changes
+  TRIM_AXES.forEach(([name, i]) => {
+    const el = $("trim" + name);
+    el.disabled = locked; el.min = -trimMax; el.max = trimMax;
+    if (deg && document.activeElement !== el && !(Date.now() - trimSent[name] < 1000)) el.value = rf.trim[i].toFixed(1);
+  });
+  $("trimZero").disabled = locked;
+  $("trimNote").textContent = !st ? "Połącz się z odbiornikiem."
+    : !deg ? "Program w tym odbiorniku jest starszy i nie podaje trymów w stopniach. Zaktualizuj go."
+      : rf.link ? "Teraz steruje " + (rf.src === "pad" ? "wirtualny pad" : "nadajnik") + ": tutaj tylko podgląd." + (rf.src === "pad" ? "" : " Trymy zmienisz na nadajniku.")
+        : `Od −${trimMax}° do ${trimMax}°, zapisuje je odbiornik.`;
+}
+
+TRIM_AXES.forEach(([name]) => {
+  const el = $("trim" + name);
+  el.onchange = () => {
+    const v = parseFloat(el.value);
+    if (!Number.isFinite(v)) { el.value = ""; renderTrim(lastStatus); return; }
+    const d = Math.max(-trimMax, Math.min(trimMax, v)).toFixed(1);
+    el.value = d;
+    trimSent[name] = Date.now();
+    send(`trim ${name.toLowerCase()} ${d}`);
+  };
+  el.onkeydown = (e) => { if (e.key === "Enter") el.blur(); };
+});
+$("trimZero").onclick = () => { if (confirm("Wyzerować wszystkie trymy w odbiorniku?")) send("trim reset"); };
+
+// One line for the transmitter's card; "" = nothing to show
+function trimTxText(t) {
+  if (!t || !Array.isArray(t.trim) || !("trimOld" in t)) return ""; // without trimOld: older LukeTX, still in %
+  return t.trimOld ? " · trymy: zaktualizuj odbiornik" : " · trymy " + TRIM_AXES.map(([n, i]) => `${n} ${degText(t.trim[i])}`).join(" ");
+}
+</script>
+<script>
+// LukeRC config page: transmitter (info.dev = "luke_tx") on the "Nadajnik" tab.
+// Virtual buttons ("key x down|up"), encoder ("enc ±1"), sticks ("joy lx ly rx ry" every 50 ms,
+// they replace the gimbals while ticked), OLED text mirror, both LEDs and the link state.
+"use strict";
+
+let txJoyTimer = null;
+let txFbSeen = false;
+
+function isTx() { return !!(info && info.dev === "luke_tx"); }
+
+// Name from info.inputs.buttons -> label and "key" code. Unknown names get their own button.
+const TX_KEY_MAP = {
+  LB: ["LB", "jl"], U: ["▲", "u"], RB: ["RB", "jr"], L: ["◀", "l"], ENC: ["klik", "c"], R: ["▶", "r"],
+  F1: ["F1", "f1"], D: ["▼", "d"], F2: ["F2 (LB+RB)", "f2"], C: ["●", "c"],
+};
+const TX_DEFAULT_INPUTS = { buttons: ["LB", "U", "RB", "L", "ENC", "R", "F1", "D", "F2"], encoder: true, axes: ["LX", "LY", "RX", "RY"] };
+
+// Where each known key goes on the pad (laid out like the PCB). Unknown names go next to F1.
+const TX_KEY_SLOT = { LB: "txSlotLB", RB: "txSlotRB", U: "txDU", D: "txDD", L: "txDL", R: "txDR", ENC: "txEncC", C: "txEncC", F1: "txSlotF", F2: "txSlotF" };
+
+function txBuildKeys(inputs) {
+  ["txSlotLB", "txSlotRB", "txDU", "txDD", "txDL", "txDR", "txEncC", "txSlotF"].forEach((id) => $(id).innerHTML = "");
+  const names = inputs.buttons || [];
+  names.forEach((name) => {
+    const [label, code] = TX_KEY_MAP[name] || [name, name.toLowerCase()];
+    const b = document.createElement("button");
+    b.textContent = label; b.dataset.k = code; b.className = "txk";
+    $(TX_KEY_SLOT[name] || "txSlotF").appendChild(b);
+    let down = false, downAt = 0;
+    b.addEventListener("contextmenu", (e) => e.preventDefault()); // long press on a phone
+    b.addEventListener("pointerdown", (e) => {
+      e.preventDefault(); down = true; downAt = performance.now(); b.classList.add("held");
+      try { b.setPointerCapture(e.pointerId); } catch (_) {}
+      send(`key ${code} down`);
+    });
+    const up = () => {
+      if (!down) return; down = false;
+      setTimeout(() => { b.classList.remove("held"); send(`key ${code} up`); }, Math.max(0, 80 - (performance.now() - downAt)));
+    };
+    ["pointerup", "pointercancel", "lostpointercapture"].forEach((ev) => b.addEventListener(ev, up));
+    b.txUp = up;
+  });
+  $("txDpad").classList.toggle("hidden", !["U", "D", "L", "R"].some((n) => names.includes(n)));
+  $("txEncRow").classList.toggle("hidden", !inputs.encoder);
+  const axes = inputs.axes || [];
+  ["txStickL", "txStickR"].forEach((id) => $(id).classList.toggle("hidden", !axes.length));
+  $("txJoyOn").parentElement.classList.toggle("hidden", !axes.length);
+  txSetUi();
+}
+
+function txActivate() {
+  txBuildKeys(info.inputs || TX_DEFAULT_INPUTS);
+  txFbSeen = false;
+  if (info.oled && info.oled.fb) send("oled on"); // full OLED mirror (falls back to text if no frames come)
+  if ($("tab-set").classList.contains("hidden")) document.querySelector('nav button[data-tab="tx"]').click(); // settings stay open (after an update)
+}
+
+// ---------- OLED frames {"t":"fb","w":128,"h":64,"z":"rle","d":base64} ----------
+function txFrame(msg) {
+  const raw = Uint8Array.from(atob(msg.d), (ch) => ch.charCodeAt(0));
+  const fb = new Uint8Array(msg.w * msg.h / 8);
+  // PackBits: n < 128 -> n+1 literal bytes; n >= 128 -> next byte (n - 125) times
+  for (let i = 0, o = 0; i < raw.length && o < fb.length;) {
+    const n = raw[i++];
+    if (n < 128) { fb.set(raw.subarray(i, i + n + 1), o); i += n + 1; o += n + 1; }
+    else { fb.fill(raw[i++], o, o + n - 125); o += n - 125; }
+  }
+  const cv = $("txFb"), ctx = cv.getContext("2d");
+  const img = ctx.createImageData(msg.w, msg.h);
+  for (let p = 0; p < msg.h / 8; p++)
+    for (let x = 0; x < msg.w; x++) {
+      const b = fb[p * msg.w + x];
+      for (let k = 0; k < 8; k++) {
+        const on = (b >> k) & 1, j = ((p * 8 + k) * msg.w + x) * 4;
+        img.data[j] = on ? 0x9f : 0; img.data[j + 1] = on ? 0xdc : 0; img.data[j + 2] = on ? 0xff : 0; img.data[j + 3] = 255;
+      }
+    }
+  ctx.putImageData(img, 0, 0);
+  if (!txFbSeen) { txFbSeen = true; cv.classList.remove("hidden"); $("txOled").classList.add("hidden"); }
+}
+
+function txSetUi() {
+  const on = connected && isTx();
+  if (!on && txFbSeen) { txFbSeen = false; $("txFb").classList.add("hidden"); $("txOled").classList.remove("hidden"); }
+  document.querySelectorAll(".txk, #txEncL, #txEncR, #txJoyOn, #txEmu").forEach((b) => b.disabled = !on);
+  $("txBtNote").classList.toggle("hidden", on);
+  if (!on) { // nothing from the last session stays on the pad
+    txJoyStop();
+    $("txLink").textContent = "nie połączono"; $("txLink").className = "badge txOnly";
+    $("txInfo").textContent = "–"; $("txOled").textContent = "\n\n\n";
+    ["txD1", "txD2"].forEach((id) => { $(id).style.background = ""; $(id).style.boxShadow = ""; });
+  }
+}
+
+function txJoyStop() {
+  if (txJoyTimer) { clearInterval(txJoyTimer); txJoyTimer = null; if (connected) send("joy off"); }
+  $("txJoyOn").checked = false;
+}
+
+$("txJoyOn").onchange = (e) => {
+  if (!e.target.checked) { txJoyStop(); return; }
+  clearInterval(txJoyTimer); // "Emulacja" ticks this box again: never two timers
+  txJoyTimer = setInterval(() => {
+    if (!connected) { txJoyStop(); return; }
+    sendStick(`joy ${padAxes.lx} ${padAxes.ly} ${padAxes.rx} ${padAxes.ry}`);
+  }, 50);
+};
+
+// Encoder turn. Shift + click = turn with the encoder pushed (LH trim on the main screen),
+// one command, so push and turn can't arrive out of order.
+function txEncTurn(dir, pushed) {
+  send(pushed ? `enc ${dir} p` : `enc ${dir}`);
+}
+["txEncL", "txEncR"].forEach((id) => {
+  const b = $(id), dir = id === "txEncL" ? -1 : 1;
+  b.addEventListener("pointerdown", () => b.classList.add("held"));
+  ["pointerup", "pointercancel", "pointerleave"].forEach((ev) =>
+    b.addEventListener(ev, () => setTimeout(() => b.classList.remove("held"), 80)));
+  b.addEventListener("click", (e) => txEncTurn(dir, e.shiftKey));
+});
+
+const TX_LINK = { off: "łącze wył.", connecting: "łączenie…", ok: "połączony", lost: "UTRATA ŁĄCZA", error: "błąd radia" };
+
+let txFbAskMs = 0;
+function renderTx(st) {
+  renderEmu(st);
+  // OLED preview lost on the device side (st.fb false): subscribe again, at most every 2 s
+  if (st.fb === false && info && info.oled && info.oled.fb && Date.now() - txFbAskMs > 2000) {
+    txFbAskMs = Date.now();
+    send("oled on");
+  }
+  $("txOled").textContent = st.oled.join("\n");
+  ["txD1", "txD2"].forEach((id, i) => {
+    const c = "#" + st.led[i];
+    $(id).style.background = c;
+    $(id).style.boxShadow = st.led[i] === "000000" ? "none" : `0 0 8px ${c}`;
+  });
+  const l = $("txLink");
+  l.textContent = st.armed ? (st.waitCentre ? "czeka na środek" : "UZBROJONY") : TX_LINK[st.link] || st.link;
+  l.className = "badge txOnly" + (st.armed ? (st.waitCentre ? " wait" : " armed") : "");
+  $("txInfo").textContent = `nadajnik ${st.bat > 0 ? `${batText(st.bat)} (${st.batPct} %)` : "–"} · odbiornik ${st.link === "ok" && !(st.rxTel && st.rxTel.cells === 0) ? st.rxBatt + " %" + (st.rxTel && st.rxTel.batSim ? " (UDAWANA)" : "") : "–"}` +
+    (st.link === "ok" ? ` · straty ${st.ackLoss} %` + trimTxText(st.rxTel) : "") + ` · drążki ${st.joy.join("/")}${st.vjoy ? " (strona)" : ""}`;
+}
+
+// ---------- emulation (emu on|off) ----------
+$("txEmu").addEventListener("change", (e) => {
+  send(e.target.checked ? "emu on" : "emu off");
+  if (e.target.checked) { $("txJoyOn").checked = true; $("txJoyOn").dispatchEvent(new Event("change")); }
+});
+$("txEmuBatt").addEventListener("change", (e) => send("emu batt " + (parseInt(e.target.value, 10) || 7800)));
+let txEmuLost = false;
+// Erasing buttons, same rule as on the OLED: click once, then hold 2 s (progress fills the button).
+// Leaving the button, releasing early or 6 s without a hold cancels.
+function holdToConfirm(id, armedText, action) {
+  const b = $(id), label = b.textContent, HOLD = 2000;
+  let armed = false, t0 = 0, raf = 0, timeout = 0, tries = 0, ignoreClickUntil = 0;
+  const paint = (pct) => { b.style.background = pct > 0 ? `linear-gradient(90deg, var(--bad) ${pct}%, transparent ${pct}%)` : ""; };
+  const show = () => { b.textContent = `${armedText} (${tries + 1}/3)`; };
+  // the release that ended a hold also fires a click: don't let it arm the button again
+  const disarm = () => { ignoreClickUntil = performance.now() + 700; armed = false; t0 = 0; tries = 0; cancelAnimationFrame(raf); clearTimeout(timeout); paint(0); b.textContent = label; b.classList.remove("armedHold"); };
+  const tick = () => {
+    if (!t0) return;
+    const pct = Math.min(100, ((performance.now() - t0) / HOLD) * 100);
+    paint(pct);
+    if (pct >= 100) { disarm(); action(); return; }
+    raf = requestAnimationFrame(tick);
+  };
+  b.addEventListener("click", () => {
+    if (armed || performance.now() < ignoreClickUntil) return;
+    armed = true; tries = 0; show(); b.classList.add("armedHold");
+    timeout = setTimeout(disarm, 6000);
+  });
+  b.addEventListener("pointerdown", (e) => {
+    if (!armed || e.detail > 1) return; // the arming click itself does not start the hold
+    clearTimeout(timeout); t0 = performance.now(); tick();
+  });
+  // released too early: next try (3 tries, then cancelled)
+  const early = () => {
+    if (!t0) return;
+    t0 = 0; cancelAnimationFrame(raf); paint(0);
+    if (++tries >= 3) { disarm(); log("anulowane (3 próby)"); return; }
+    show(); timeout = setTimeout(disarm, 6000);
+  };
+  ["pointerup", "pointerleave", "pointercancel"].forEach((ev) => b.addEventListener(ev, early));
+}
+holdToConfirm("txCalReset", "Przytrzymaj 2 s", () => send("cal reset"));
+holdToConfirm("txFactory", "Przytrzymaj 2 s", () => factoryResetAndReconnect());
+
+// Factory reset restarts the transmitter: the firmware says {"t":"restart"} first (also when the reset
+// comes from the OLED menu), then the page disconnects, waits for it to come back and connects again.
+async function factoryResetAndReconnect() {
+  await send("factory yes"); // the answer {"t":"restart"} starts reconnectAfterRestart()
+}
+
+let txReconnecting = false;
+async function reconnectAfterRestart() {
+  if (txReconnecting) return;
+  txReconnecting = true;
+  const again = () => txReconnecting && !connected && !attempt; // stops when the user connects or changes the mode
+  try {
+    const prev = port; // the receiver may be on another USB port of the same computer
+    const wasBle = lastPortBle; // port itself may be gone already
+    log((devMode === "tx" ? "nadajnik" : "odbiornik") + " się restartuje, łączę ponownie…");
+    await disconnect();
+    if (wasBle) {
+      for (let i = 0; i < 3 && again(); i++) { await new Promise((r) => setTimeout(r, 4000)); if (again()) await connectBleAgain(); }
+      return;
+    }
+    if (!("serial" in navigator)) return;
+    await new Promise((r) => setTimeout(r, 1500)); // let the old USB port disappear first
+    for (let i = 0; i < 20 && again(); i++) {
+      await new Promise((r) => setTimeout(r, 750));
+      const ports = (await navigator.serial.getPorts()).filter((p) => (p.getInfo ? p.getInfo().usbVendorId : 0) === 0x303a);
+      const p = ports.includes(prev) ? prev : ports.length === 1 ? ports[0] : null;
+      if (!p || !again()) continue;
+      await startSession(p);
+    }
+    if (again()) log("  nie połączyłem się sam: kliknij „Połącz”", "bad");
+  } finally { txReconnecting = false; }
+}
+$("txEmuLost").addEventListener("click", () => { txEmuLost = !txEmuLost; send("emu link " + (txEmuLost ? "lost" : "ok")); });
+function renderEmu(st) {
+  const on = !!st.emu;
+  $("txEmu").checked = on;
+  $("txEmuOpts").classList.toggle("hidden", !on);
+  txEmuLost = !!st.emuLost;
+  $("txEmuLost").textContent = txEmuLost ? "Przywróć łącze" : "Symuluj utratę łącza";
+  $("txEmuLost").classList.toggle("held", txEmuLost);
+}
+
+// Never leave a key down: window loses focus / page goes to background -> release held keys.
+function txReleaseHeld() { document.querySelectorAll(".txk").forEach((b) => b.txUp && b.txUp()); }
+addEventListener("blur", txReleaseHeld);
+document.addEventListener("visibilitychange", () => { if (document.hidden) txReleaseHeld(); });
+</script>
+<script>
+// LukeRC config page: firmware update over Bluetooth, for the device of the chosen mode.
+// GitHub Actions builds both firmwares from main and publishes them next to this page
+// (firmware/luke_tx.json, luke_fly_rx.json + .bin). Protocol: lib/common/include/common/ota.h.
+"use strict";
+
+const OTA_URL = (/\.github\.io$/.test(location.hostname) ? new URL(".", location.href).href
+  : "https://lukesky91.github.io/LukeRC-app/") + "firmware/"; // page opened from a file: same place, over the internet
+
+const OTA_DEV = { // the words used in the messages
+  tx: { json: "luke_tx.json", who: "nadajnik", whom: "nadajnika", where: "nadajniku", withWhom: "nadajnikiem" },
+  rx: { json: "luke_fly_rx.json", who: "odbiornik", whom: "odbiornika", where: "odbiorniku", withWhom: "odbiornikiem" },
+};
+const otaDev = () => OTA_DEV[devMode];
+const otaCap = (s) => s[0].toUpperCase() + s.slice(1);
+
+const OTA_ERR = {
+  "Bluetooth only": "aktualizacja działa tylko przez Bluetooth", "armed": "model jest uzbrojony",
+  "link is on": "wyłącz najpierw łącze w nadajniku (Menu › Radio › Link)", "new fw on trial": "poprzednia aktualizacja jeszcze się sprawdza, odczekaj 15 s",
+  "bad checksum": "dane dotarły uszkodzone", "bad image": "plik nie pasuje do tego urządzenia", "Bluetooth lost": "zerwane połączenie Bluetooth",
+  "no data": "telefon przestał wysyłać", "cancelled": "anulowane", "flash error": "błąd zapisu pamięci", "no memory": "za mało wolnej pamięci",
+  "bad size": "zły rozmiar pliku", "already running": "aktualizacja już trwa",
+};
+
+let otaLatest = null;   // the published version for the chosen mode
+let otaExpect = null;   // build id sent, checked after the restart
+let otaEvents = [];     // messages for the running update
+let otaRunning = false; // from the click to the end, also while the file is still being downloaded
+let otaWake = null;
+
+const otaSleep = (ms) => new Promise((r) => setTimeout(r, ms));
+const otaIsBle = () => typeof BleSerialPort !== "undefined" && port instanceof BleSerialPort;
+
+function otaSay(text, cls) { $("otaMsg").textContent = text; $("otaMsg").className = "note" + (cls ? " " + cls : ""); }
+
+async function otaCheck() {
+  const mode = devMode;
+  otaLatest = null;
+  $("otaNew").textContent = "sprawdzam…"; $("otaDesc").textContent = "";
+  try {
+    const r = await fetch(OTA_URL + otaDev().json + "?t=" + Date.now(), { cache: "no-store" });
+    if (!r.ok) throw new Error("HTTP " + r.status);
+    const latest = await r.json();
+    if (mode !== devMode) return; // switched meanwhile, the other check is running
+    otaLatest = latest;
+    const when = new Date(otaLatest.date).toLocaleString("pl-PL", { day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit" });
+    $("otaNew").textContent = `${otaLatest.fw} (${otaLatest.build})`;
+    $("otaDesc").textContent = `z ${when}: ${otaLatest.subject}`;
+  } catch (e) {
+    if (mode !== devMode) return;
+    $("otaNew").textContent = "nie udało się sprawdzić";
+    $("otaDesc").textContent = /^HTTP/.test(e.message) ? `(${e.message})` : "(brak internetu?)";
+  }
+  otaSetUi();
+}
+
+// The mode was changed at the top: the card shows the other device
+function otaSetDev() {
+  if (otaRunning) return; // a tap on the mode that is already on
+  $("otaWhere").textContent = "W " + otaDev().where;
+  otaExpect = null;
+  otaCheck();
+}
+
+// Radio frame version (COMM_FRAME_VERSION): both sides must have the same one. Firmware older than v3 does not tell it: 0.
+// The last seen one of each device is kept, because only one of them is connected at a time.
+function otaSeenFrame(m, frame) {
+  const key = "lukeRcFrame_" + m;
+  if (frame !== undefined) localStorage.setItem(key, frame);
+  const v = localStorage.getItem(key);
+  return v === null ? null : +v;
+}
+function otaFrameChanges() { return !!(otaLatest && otaLatest.frame && (info.frame || 0) !== otaLatest.frame); }
+
+function otaFrameNote(on) {
+  let text = "";
+  if (on) {
+    const other = devMode === "tx" ? "rx" : "tx", seen = otaSeenFrame(other);
+    if (otaFrameChanges()) text = "Ta wersja zmienia łączność radiową: wgraj nową i do nadajnika, i do odbiornika. Nowy program nie połączy się ze starym.";
+    else if (info.frame && seen !== null && seen !== info.frame) text = `${otaCap(OTA_DEV[other].who)} przy ostatnim połączeniu ze stroną miał inną wersję łączności radiowej. Zaktualizuj go też, inaczej się nie połączą.`;
+  }
+  $("otaFrame").textContent = text;
+  $("otaFrame").classList.toggle("hidden", !text);
+}
+
+function otaSetUi() {
+  const b = $("otaGo");
+  if (otaRunning) { b.disabled = true; return; }
+  const on = connected && !!info && devMatches();
+  otaFrameNote(on);
+  $("otaCur").textContent = on ? info.fw + (info.build ? ` (${info.build})` : "") : "–";
+  const same = on && otaLatest && info.build === otaLatest.build;
+  b.textContent = same ? "Wgraj jeszcze raz" : "Aktualizuj";
+  b.className = on && otaLatest && !same ? "primary" : "";
+  b.disabled = !(on && otaLatest && info.build && otaIsBle());
+  $("otaCheck").disabled = false;
+  if (otaExpect) return; // the result of the last update stays visible
+  if (!on) otaSay(`Połącz się z ${otaDev().withWhom} przez Bluetooth.`);
+  else if (!info.build) otaSay(`Ta wersja w ${otaDev().where} nie umie się jeszcze aktualizować. Pierwszy raz trzeba wgrać program kablem z komputera.`);
+  else if (!otaIsBle()) otaSay("Aktualizacja działa przez Bluetooth, teraz jest połączenie kablem.");
+  else if (same) otaSay("Masz najnowszą wersję.", "ok");
+  else otaSay("Trzymaj telefon blisko i nie wyłączaj ekranu. Ustawienia i kalibracja zostają.");
+}
+
+// Lines {"t":"ota",...} from the device
+function otaMessage(m) {
+  if (m.s === "valid") { if (otaExpect) otaFinished(); return; }
+  otaEvents.push(m);
+  if (otaWake) otaWake();
+}
+
+async function otaNext(ms) {
+  if (!otaEvents.length) await new Promise((r) => { otaWake = r; setTimeout(r, ms); });
+  otaWake = null;
+  return otaEvents.shift() || null;
+}
+
+function otaFail(m) { const e = new Error(OTA_ERR[m.m] || m.m); e.device = m.s === "err"; return e; } // "err": it restarts itself
+
+async function otaSend(image, chunk, win) {
+  const rx = port.rx, size = image.length, t0 = performance.now();
+  let pos = 0, acked = 0, moved = t0;
+  while (acked < size) {
+    const canSend = pos < size && pos - acked + chunk <= win;
+    for (let m; (m = canSend ? otaEvents.shift() : await otaNext(1500));) {
+      if (m.s === "err") throw otaFail(m);
+      if (m.s === "ack" && m.n > acked) {
+        acked = m.n; moved = performance.now(); pos = Math.max(pos, acked);
+        const pct = Math.floor(acked * 100 / size);
+        $("otaBar").value = pct;
+        otaSay(`Wgrywam: ${pct} % (${Math.round(acked / 1.024 / (moved - t0))} KB/s). Nie wyłączaj ekranu telefonu.`);
+      }
+      if (m.s === "gap") pos = m.n;
+      if (!canSend) break;
+    }
+    if (!connected || !port) throw new Error(OTA_ERR["Bluetooth lost"]);
+    if (performance.now() - moved > 20000) throw new Error(otaDev().who + " nie odpowiada");
+    if (!canSend) {
+      // window full and nothing came back for a while: send again from the last confirmed byte
+      if (performance.now() - moved > 1500 && !otaEvents.length && pos > acked) { pos = acked; moved += 1500; }
+      continue;
+    }
+    const n = Math.min(chunk, size - pos);
+    const pkt = new Uint8Array(4 + n);
+    new DataView(pkt.buffer).setUint32(0, pos, true);
+    pkt.set(image.subarray(pos, pos + n), 4);
+    try { await otaWrite(rx, pkt); pos += n; }
+    catch (e) {
+      if (!connected || !port) throw new Error(OTA_ERR["Bluetooth lost"]);
+      await otaSleep(50); // stack busy: the same packet again
+    }
+  }
+}
+
+async function otaWrite(rx, pkt) {
+  if (typeof rx.writeValueWithoutResponse === "function") await rx.writeValueWithoutResponse(pkt);
+  else await rx.writeValue(pkt);
+}
+
+async function otaRun() {
+  if (otaRunning || !connected || !info || !devMatches() || !otaLatest) return;
+  if (otaFrameChanges() && !confirm("Ta wersja zmienia łączność radiową. Dopóki nadajnik i odbiornik nie mają obu nowych programów, nie połączą się ze sobą. Wgrać teraz?")) return;
+  otaRunning = true;
+  otaSetUi();
+  try { await otaUpdate(otaLatest); }
+  finally { otaRunning = otaBusy = false; setUi(); }
+}
+
+async function otaUpdate(target) {
+  let lock = null, started = false;
+  otaExpect = null; otaEvents = [];
+  $("otaBar").value = 0;
+  otaSay("Pobieram program z GitHuba…");
+  try {
+    const r = await fetch(OTA_URL + target.file, { cache: "no-store" });
+    if (!r.ok) throw new Error("pobieranie: HTTP " + r.status);
+    const image = new Uint8Array(await r.arrayBuffer());
+    const sha = [...new Uint8Array(await crypto.subtle.digest("SHA-256", image))].map((x) => x.toString(16).padStart(2, "0")).join("");
+    if (image.length !== target.size || sha !== target.sha256) throw new Error("pobrany plik jest niekompletny, spróbuj jeszcze raz za chwilę");
+
+    try { lock = await navigator.wakeLock.request("screen"); } catch (e) {} // screen off = Chrome stops sending
+    txJoyStop(); stopThrottleKeepalive(); padDisarm();
+    await send("stream off"); if (isTx()) await send("release");
+    await send(`ota begin ${image.length} ${sha}`);
+    otaBusy = true; // nothing else may be written from here on
+    $("otaBar").classList.remove("hidden"); $("otaCheck").disabled = true; setUi();
+    const m = await otaNext(5000);
+    if (!m) throw new Error(otaDev().who + " nie odpowiedział");
+    if (m.s !== "ready") throw otaFail(m);
+    started = true;
+    log(`aktualizacja: ${target.fw} (${target.build}), ${image.length} B, pakiet ${m.chunk} B`);
+    await otaSend(image, m.chunk, m.win);
+    otaSay(`Sprawdzam program w ${otaDev().where}…`);
+    const end = await otaNext(10000);
+    if (!end) throw new Error("brak potwierdzenia, że program dotarł");
+    if (end.s !== "done") throw otaFail(end);
+    otaExpect = target.build;
+    otaSay(`Wgrane. ${otaCap(otaDev().who)} się restartuje, łączę ponownie…`);
+    log("aktualizacja: wgrane, restart");
+  } catch (e) {
+    log("! aktualizacja: " + e.message, "bad");
+    otaExpect = "failed"; // keeps the message on the page
+    otaSay(`Nie udało się: ${e.message}. ${started ? otaCap(otaDev().who) + " zostaje przy poprzedniej wersji, można spróbować jeszcze raz." : ""}`, "bad");
+    if (started && !e.device && connected && port && port.rx) {
+      try { await otaWrite(port.rx, new Uint8Array([255, 255, 255, 255])); } catch (e2) {} // cancel
+    }
+  }
+  if (lock) lock.release().catch(() => {});
+  $("otaBar").classList.add("hidden");
+  if (started) { await otaSleep(3500); otaBusy = false; await reconnectAfterRestart(); } // it restarts after a success and a failure
+  else if (connected) { otaBusy = false; await send("stream on"); }
+}
+
+// After every connection ({"t":"info"}): did the new firmware start?
+function otaAfterConnect() {
+  if (otaBusy || !otaExpect || otaExpect === "failed") return;
+  if (info.build !== otaExpect) {
+    otaExpect = "failed";
+    otaSay(`Nowa wersja nie uruchomiła się poprawnie i ${otaDev().who} sam wrócił do poprzedniej.`, "bad");
+  } else if (info.ota === "trial") {
+    otaSay(`Nowa wersja działa. Jeszcze kilka sekund sprawdzania, nie wyłączaj ${otaDev().whom}…`);
+  } else otaFinished();
+}
+
+function otaFinished() {
+  log("aktualizacja: potwierdzona");
+  otaSay(`Gotowe, ${otaDev().who} ma wersję ${info.fw} (${info.build}).`, "ok");
+  otaExpect = "done"; // keeps the message
+}
+
+$("otaGo").onclick = otaRun;
+$("otaCheck").onclick = () => { otaExpect = null; otaCheck(); };
+</script>
+<script>
+// LukeRC config page: the receiver's Bluetooth pairing code and paired phones ("btcode", "ble forget").
+// The code is made up by the receiver; a phone that is connected here over Bluetooth already knows it.
+"use strict";
+
+function rxCodeSetUi() {
+  const on = connected && !!info && !isTx() && devMatches(), code = on && info.btcode;
+  $("rxCodeRow").classList.toggle("hidden", !code);
+  $("rxCodeNow").textContent = !on ? "" : !code ? "" : code === "0" ? "jeszcze brak, powstaje przy pierwszym włączeniu Bluetooth" : code;
+  $("rxCodeNote").textContent = on && !code
+    ? "Program w tym odbiorniku jest jeszcze sprzed kodu: łączy się z każdym telefonem."
+    : on ? "Nowy telefon wpisuje ten kod raz przy parowaniu. Zmiana tutaj nie usuwa sparowanych telefonów. Nowy losowy kod i usunięcie telefonów są też w nadajniku: Menu › Radio › RX."
+      : "Nowy telefon przy pierwszym połączeniu pyta o 6-cyfrowy kod. Znajdziesz go w nadajniku: Menu › Radio › RX › BT code (po pierwszym połączeniu radiowym z odbiornikiem) albo tutaj po połączeniu kablem.";
+}
+
+let forgetDone = null; // waits for the receiver to confirm "ble forget"
+
+// Steps under the header: after the phones were forgotten, or after a pairing that failed
+function pairHelpSetUi() {
+  const show = !!pairHelp && !connected && !attempt, tx = devMode === "tx", name = tx ? "LukeTX" : "LukeFlyRX";
+  $("pairHelp").classList.toggle("hidden", !show);
+  if (!show) return;
+  $("pairHelpT").textContent = pairHelp === "forgot" ? "Żeby połączyć ten telefon jeszcze raz:" : "Parowanie się nie udało. Po kolei:";
+  const steps = [`W telefonie: Ustawienia › Bluetooth, usuń „${name}” (jeśli jest na liście).`];
+  if (pairHelp === "failed") steps.push(tx ? "Połącz jeszcze raz i przepisz kod z ekranu nadajnika."
+    : "Sprawdź kod w nadajniku: Menu › Radio › RX › BT code. Połącz jeszcze raz i wpisz go w telefonie.");
+  else steps.push("Połącz jeszcze raz i wpisz kod z nadajnika: Menu › Radio › RX › BT code.");
+  if (pairHelp === "failed" && !tx) steps.push("Dalej nie działa? Po 5 nieudanych albo przerwanych próbach odbiornik odrzuca każdy kod. Wyłącz i włącz jego zasilanie albo wybierz w nadajniku Menu › Radio › RX › New code.");
+  $("pairHelpL").replaceChildren(...steps.map((s) => { const li = document.createElement("li"); li.textContent = s; return li; }));
+}
+
+function rxCodeAnswer(m) {
+  info.btcode = m.code;
+  if (m.ok) $("rxCodeNew").value = "";
+  rxCodeSetUi();
+  $("rxCodeMsg").textContent = m.ok ? "Zapisane." : "Odbiornik nie przyjął kodu.";
+}
+
+$("rxCodeSet").onclick = () => {
+  const v = $("rxCodeNew").value.trim();
+  if (!/^[1-9]\d{5}$/.test(v)) { $("rxCodeMsg").textContent = "Kod ma 6 cyfr, pierwsza nie może być zerem."; return; }
+  $("rxCodeMsg").textContent = "";
+  send("btcode " + v);
+};
+
+$("rxForget").onclick = async () => {
+  if (!confirm("Usunąć z odbiornika wszystkie sparowane telefony? Każdy będzie musiał wpisać kod jeszcze raz.")) return;
+  const ble = otaIsBle(); // this phone is dropped too
+  $("rxCodeMsg").textContent = "Usuwam…";
+  const answer = new Promise((r) => { forgetDone = r; setTimeout(() => r(false), 2000); });
+  await send("ble forget");
+  const ok = await answer;
+  forgetDone = null;
+  // firmware older than the answer just ends the connection
+  $("rxCodeMsg").textContent = ok ? "Telefony usunięte." : "Odbiornik nie potwierdził usunięcia.";
+  if (!ble) return;
+  if (connected) await disconnect();
+  notice = ok ? "telefony usunięte z odbiornika" : "odbiornik nie potwierdził usunięcia telefonów";
+  pairHelp = ok ? "forgot" : "";
+  setUi();
+};
+</script>
+<script>
+// LukeRC config page: Start-up: browser check, tabs, connect button, console, page close.
+"use strict";
+
+if (!("serial" in navigator)) $("btnConnectAll").disabled = true;
+if (!("usb" in navigator)) $("btnUsb").disabled = true;
+if (!IN_APP && !("serial" in navigator) && !("bluetooth" in navigator)) $("nosupport").classList.remove("hidden");
+
+// ---------- tabs ----------
+document.querySelectorAll("nav button").forEach((b) => b.onclick = () => {
+  document.querySelectorAll("nav button").forEach((x) => x.classList.toggle("active", x === b));
+  document.querySelectorAll("main > div[id^=tab-]").forEach((t) => t.classList.toggle("hidden", t.id !== "tab-" + b.dataset.tab));
+  if (b.dataset.tab !== "pad") padDisarm("zmiana zakładki");
+  if (b.dataset.tab === "log") { fitLog(); $("log").scrollTop = $("log").scrollHeight; } // lines added while hidden
+});
+
+// ---------- buttons ----------
+$("btnConnect").onclick = () => connected ? disconnect() : attempt ? cancelAttempt() : connect(false);
+$("btnConnectAll").onclick = () => { if (!connected) connect(true); };
+$("btnUsbReset").onclick = async () => {
+  if (!(port instanceof UsbSerialPort)) return;
+  log("→ reset ESP (RTS), po chwili połącz ponownie", "tx");
+  try { await port.hardReset(); } catch (e) { log("! reset: " + e.message, "bad"); }
+};
+$("btnUsb").onclick = () => { if (!connected) connectUsb(false); };
+$("btnApp").onclick = () => { if (!connected) connectApp(); };
+$("btnBleRe").onclick = () => { if (!connected) connectBleAgain(); };
+$("btnBleOff").onclick = () => {
+  if (confirm("Wyłączyć Bluetooth w ESP do restartu? Połączenie się zerwie; ESP włączy BT znów po odłączeniu i podłączeniu zasilania.")) send("ble off");
+};
+$("calArm").onchange = () => setUi(); // locking does not move the servo
+$("btnBle").onclick = () => { if (!connected) connectBle(false); };
+$("btnBleAll").onclick = () => { if (!connected) connectBle(true); };
+logSerialDiag();
+
+$("btnClear").onclick = () => { $("log").textContent = ""; };
+$("btnCopy").onclick = async () => {
+  const b = $("btnCopy"), t = $("log").innerText;
+  try { await navigator.clipboard.writeText(t); b.textContent = "Skopiowano"; }
+  catch (e) { const r = document.createRange(); r.selectNodeContents($("log")); const s = getSelection(); s.removeAllRanges(); s.addRange(r); document.execCommand("copy"); b.textContent = "Skopiowano"; }
+  setTimeout(() => { b.textContent = "Kopiuj log"; }, 1500);
+};
+$("btnSend").onclick = () => { const v = $("cmd").value.trim(); if (v) { send(v); $("cmd").value = ""; } };
+$("cmd").onkeydown = (e) => { if (e.key === "Enter") $("btnSend").onclick(); };
+window.addEventListener("beforeunload", () => {
+  if (!connected) return;
+  if (isTx()) { send("release"); send("emu off"); } else send("t 0");
+  send("stream off");
+});
+if ("usb" in navigator) navigator.usb.addEventListener("disconnect", (e) => {
+  if (connected && port && port.device === e.device) { log("! urządzenie USB odłączone", "bad"); disconnect(true); }
+});
+if ("serial" in navigator) navigator.serial.addEventListener("disconnect", (e) => {
+  if (connected && e.target === port) { log("! urządzenie odłączone", "bad"); disconnect(true); } // not another USB port
+});
+// Log tab fills the rest of the screen; only the log itself scrolls.
+function fitLog() {
+  const el = $("log");
+  if ($("tab-log").classList.contains("hidden")) return;
+  const top = el.getBoundingClientRect().top + window.scrollY;
+  const below = $("logCtl").offsetHeight + 12;
+  el.style.height = Math.max(160, window.innerHeight - top - below) + "px";
+  const extra = document.scrollingElement.scrollHeight - window.innerHeight; // margins/padding not counted above
+  if (extra > 0) el.style.height = Math.max(160, el.offsetHeight - extra) + "px";
+}
+window.addEventListener("resize", fitLog);
+$("adv").addEventListener("toggle", fitLog);
+setUi(); // initial button state (primary button per platform)
+</script>
+<script>
+// LukeRC config page: page mode chosen at the top, before connecting: "Nadajnik" (transmitter) or
+// "Odbiornik" (receiver). Each mode has its own tabs; the stick pads move between the two pads.
+// A connection to the other kind of device shows a banner (no silent switch).
+"use strict";
+
+function setDevMode(m) {
+  if (m !== devMode) { cancelAttempt(); notice = pairHelp = ""; txReconnecting = false; } // still trying the other device: stop
+  devMode = m;
+  localStorage.setItem("lukeRcDev", m);
+  document.body.classList.toggle("devtx", m === "tx");
+  document.querySelectorAll("#devSel button").forEach((b) => b.classList.toggle("active", b.dataset.dev === m));
+  const tx = m === "tx";
+  (tx ? $("txStickL") : $("padsHome")).appendChild($("padL"));
+  (tx ? $("txStickR") : $("padsHome")).appendChild($("padR"));
+  $("padL").querySelector(".padLbl").textContent = tx ? "L · LH / LV" : "L · gaz / kierunek";
+  $("padR").querySelector(".padLbl").textContent = tx ? "R · RH / RV" : "R · lotki / wysokość";
+  document.title = tx ? "LukeTX – nadajnik" : "LukeFlyRX – odbiornik";
+  $("btnBle").title = "Web Bluetooth: " + (tx ? "nadajnik rozgłasza się jako LukeTX" : "odbiornik rozgłasza się jako LukeFlyRX");
+  if (!info || !connected) txBuildKeys(TX_DEFAULT_INPUTS); // pad preview before connecting
+  document.querySelector(tx ? 'nav button[data-tab="tx"]' : 'nav button[data-tab="dash"]').click();
+  otaSetDev();
+  if (connected && info) handleInfo(); // after the banner button: activate the connected device
+  else setUi();
+}
+
+document.querySelectorAll("#devSel button").forEach((b) => b.onclick = () => setDevMode(b.dataset.dev));
+$("devWarnBtn").onclick = () => setDevMode(infoDevMode());
+setDevMode(devMode);
+</script>
+</body>
+</html>
